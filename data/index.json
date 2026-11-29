@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-11-27T09:05:23+08:00",
+  "updated_at": "2026-11-30T07:32:14+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261121",
+  "cutoff": "20261124",
   "entries": [
+    {
+      "date": "20261127",
+      "generated_at": "2026-11-30T07:32:14",
+      "gate_tag": "週一警戒（美股週末大幅）",
+      "gate_advice": "夜盤／參考 -197（−300–−100）：提高偏空池權重；慎追昨強勢高位。｜週一否決：那指週末 +0.33%（NQ）、費半週五 +4.69%（不作主資料），與夜盤反向，偏向不升級；美股週末大幅，提高警戒、開盤前不追。",
+      "index_change": -197.0,
+      "index_change_pct": "-0.50%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "3701 大眾控",
+        "4977 眾達-KY",
+        "6443 元晶",
+        "2316 楠梓電",
+        "3715 定穎投控"
+      ],
+      "file": "data/reports/20261127.json"
+    },
     {
       "date": "20261126",
       "generated_at": "2026-11-27T07:32:33",
@@ -42,45 +61,7 @@
         "6269 台郡"
       ],
       "file": "data/reports/20261125.json"
-    },
-    {
-      "date": "20261124",
-      "generated_at": "2026-11-25T07:35:28",
-      "gate_tag": "高波動警戒（大跌）",
-      "gate_advice": "|Δ|=1842≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
-      "index_change": -1842.0,
-      "index_change_pct": "-4.57%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "2618 長榮航",
-        "5469 瀚宇博",
-        "9933 中鼎",
-        "2468 華經",
-        "8033 雷虎"
-      ],
-      "file": "data/reports/20261124.json"
-    },
-    {
-      "date": "20261123",
-      "generated_at": "2026-11-24T07:35:16",
-      "gate_tag": "高波動警戒（大漲）",
-      "gate_advice": "|Δ|=3170≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
-      "index_change": 3170.0,
-      "index_change_pct": "+8.65%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "2481 強茂",
-        "3715 定穎投控",
-        "6269 台郡",
-        "2337 旺宏",
-        "1802 台玻"
-      ],
-      "file": "data/reports/20261123.json"
     }
   ],
-  "count": 4
+  "count": 3
 }
