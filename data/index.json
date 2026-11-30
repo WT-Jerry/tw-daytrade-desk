@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-11-30T09:05:23+08:00",
+  "updated_at": "2026-12-01T07:35:17+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261124",
+  "cutoff": "20261125",
   "entries": [
+    {
+      "date": "20261130",
+      "generated_at": "2026-12-01T07:35:17",
+      "gate_tag": "偏空",
+      "gate_advice": "夜盤／參考 -120（−300–−100）：提高偏空池權重；慎追昨強勢高位。",
+      "index_change": -120.0,
+      "index_change_pct": "-0.29%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "4916 事欣科",
+        "2316 楠梓電",
+        "2465 麗臺",
+        "2344 華邦電",
+        "6443 元晶"
+      ],
+      "file": "data/reports/20261130.json"
+    },
     {
       "date": "20261127",
       "generated_at": "2026-11-30T07:32:14",
@@ -42,25 +61,6 @@
         "2880 華南金"
       ],
       "file": "data/reports/20261126.json"
-    },
-    {
-      "date": "20261125",
-      "generated_at": "2026-11-26T07:32:54",
-      "gate_tag": "偏多",
-      "gate_advice": "夜盤／參考 +274（100–300）：提高偏多池權重；慎追過度延伸。",
-      "index_change": 274.0,
-      "index_change_pct": "+0.72%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "1802 台玻",
-        "6112 邁達特",
-        "4977 眾達-KY",
-        "4916 事欣科",
-        "6269 台郡"
-      ],
-      "file": "data/reports/20261125.json"
     }
   ],
   "count": 3
