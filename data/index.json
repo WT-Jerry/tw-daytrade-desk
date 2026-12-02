@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-02T09:05:23+08:00",
+  "updated_at": "2026-12-03T07:33:49+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261126",
+  "cutoff": "20261127",
   "entries": [
+    {
+      "date": "20261202",
+      "generated_at": "2026-12-03T07:33:49",
+      "gate_tag": "偏多",
+      "gate_advice": "夜盤／參考 +277（100–300）：提高偏多池權重；慎追過度延伸。",
+      "index_change": 277.0,
+      "index_change_pct": "+0.67%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "4526 東台",
+        "4916 事欣科",
+        "4927 泰鼎-KY",
+        "6443 元晶",
+        "3576 聯合再生"
+      ],
+      "file": "data/reports/20261202.json"
+    },
     {
       "date": "20261201",
       "generated_at": "2026-12-02T07:32:59",
@@ -42,25 +61,6 @@
         "6443 元晶"
       ],
       "file": "data/reports/20261130.json"
-    },
-    {
-      "date": "20261127",
-      "generated_at": "2026-11-30T07:32:14",
-      "gate_tag": "週一警戒（美股週末大幅）",
-      "gate_advice": "夜盤／參考 -197（−300–−100）：提高偏空池權重；慎追昨強勢高位。｜週一否決：那指週末 +0.33%（NQ）、費半週五 +4.69%（不作主資料），與夜盤反向，偏向不升級；美股週末大幅，提高警戒、開盤前不追。",
-      "index_change": -197.0,
-      "index_change_pct": "-0.50%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "3701 大眾控",
-        "4977 眾達-KY",
-        "6443 元晶",
-        "2316 楠梓電",
-        "3715 定穎投控"
-      ],
-      "file": "data/reports/20261127.json"
     }
   ],
   "count": 3
