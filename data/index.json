@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-07T09:05:23+08:00",
+  "updated_at": "2026-12-08T08:27:04+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261201",
+  "cutoff": "20261202",
   "entries": [
+    {
+      "date": "20261207",
+      "generated_at": "2026-12-08T08:27:04",
+      "gate_tag": "高波動警戒（大跌）",
+      "gate_advice": "|Δ|=377≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
+      "index_change": -377.0,
+      "index_change_pct": "-0.97%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "6416 瑞祺電通",
+        "2355 敬鵬",
+        "2465 麗臺",
+        "3715 定穎投控",
+        "4916 事欣科"
+      ],
+      "file": "data/reports/20261207.json"
+    },
     {
       "date": "20261204",
       "generated_at": "2026-12-07T07:31:56",
@@ -42,25 +61,6 @@
         "6282 康舒"
       ],
       "file": "data/reports/20261203.json"
-    },
-    {
-      "date": "20261202",
-      "generated_at": "2026-12-03T07:33:49",
-      "gate_tag": "偏多",
-      "gate_advice": "夜盤／參考 +277（100–300）：提高偏多池權重；慎追過度延伸。",
-      "index_change": 277.0,
-      "index_change_pct": "+0.67%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "4526 東台",
-        "4916 事欣科",
-        "4927 泰鼎-KY",
-        "6443 元晶",
-        "3576 聯合再生"
-      ],
-      "file": "data/reports/20261202.json"
     }
   ],
   "count": 3
