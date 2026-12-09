@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-09T09:05:25+08:00",
+  "updated_at": "2026-12-10T07:32:16+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261203",
+  "cutoff": "20261204",
   "entries": [
+    {
+      "date": "20261209",
+      "generated_at": "2026-12-10T07:32:16",
+      "gate_tag": "高波動警戒（大漲）",
+      "gate_advice": "|Δ|=1071≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
+      "index_change": 1071.0,
+      "index_change_pct": "+2.77%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "2355 敬鵬",
+        "2374 佳能",
+        "3701 大眾控",
+        "6919 康霈*",
+        "4916 事欣科"
+      ],
+      "file": "data/reports/20261209.json"
+    },
     {
       "date": "20261208",
       "generated_at": "2026-12-09T07:32:56",
@@ -42,25 +61,6 @@
         "4916 事欣科"
       ],
       "file": "data/reports/20261207.json"
-    },
-    {
-      "date": "20261204",
-      "generated_at": "2026-12-07T07:31:56",
-      "gate_tag": "中性",
-      "gate_advice": "|Δ|=16<100：中性盤，多空皆可，重個股結構與開盤量能。｜週一：美股那指／費半取得失敗，不否決夜盤。",
-      "index_change": 16.0,
-      "index_change_pct": "+0.04%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "4919 新唐",
-        "3704 合勤控",
-        "2453 凌群",
-        "6108 競國",
-        "3714 富采"
-      ],
-      "file": "data/reports/20261204.json"
     }
   ],
   "count": 3
