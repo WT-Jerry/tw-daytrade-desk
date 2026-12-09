@@ -339,7 +339,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "bearish_watch",
+      "open_structure_zh": "偏空觀察",
+      "open_structure_event": "false_breakout",
+      "open_structure_reason": "第一根假突破68後收在下方，偏空觀察；量能無同時段可比；先賣後買未核",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "4916",
@@ -525,7 +531,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "false_breakdown",
+      "open_structure_reason": "第一根假跌破106.5後收在上方，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     },
     {
       "code": "2484",
@@ -708,7 +720,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "bullish_watch",
+      "open_structure_zh": "偏多觀察",
+      "open_structure_event": "gap_up_hold",
+      "open_structure_reason": "跳空站上55.4，偏多觀察；量能無同時段可比",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "6456",
@@ -875,7 +893,13 @@
             "unfilled_gap_near_edge"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "false_breakdown",
+      "open_structure_reason": "第一根假跌破63.6後收在上方，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     },
     {
       "code": "2359",
@@ -1060,7 +1084,13 @@
             "rolling_high_15d"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "false_breakdown",
+      "open_structure_reason": "第一根假跌破95.3後收在上方，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     },
     {
       "code": "4919",
@@ -1224,7 +1254,13 @@
             "rolling_high_15d"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "false_breakdown",
+      "open_structure_reason": "第一根假跌破103.5後收在上方，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     },
     {
       "code": "2344",
@@ -1383,7 +1419,13 @@
             "vwap"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "gap_up_hold",
+      "open_structure_reason": "跳空站上107，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     },
     {
       "code": "3706",
@@ -1564,7 +1606,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "false_breakdown",
+      "open_structure_reason": "第一根假跌破60.5後收在上方，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     },
     {
       "code": "3715",
@@ -1731,7 +1779,13 @@
             "vwap"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "bullish_watch",
+      "open_structure_zh": "偏多觀察",
+      "open_structure_event": "gap_up_hold",
+      "open_structure_reason": "跳空站上139.5，偏多觀察；量能無同時段可比",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "6770",
@@ -1899,7 +1953,13 @@
             "pivot_s1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "neutral_watch",
+      "open_structure_zh": "先觀望",
+      "open_structure_event": "false_breakdown",
+      "open_structure_reason": "第一根假跌破51.2後收在上方，偏多觀察；距離下一層不足，改先觀望",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": true
     }
   ],
   "report_text": "[FINANCE]\n**每日當沖觀察報告（07:30）** · 資料日 `D=20261208`\n產出時間：2026-12-09 07:32:56\n\n### 1. 大盤／夜盤情境\n- 來源：台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）\n- 參考價：38,924｜昨收：39,043｜漲跌：**-101**（-0.26%）\n- 區間：開 39,100／高 39,159／低 38,531\n- 情境標籤：**偏空**\n- 操作建議：夜盤／參考 -101（−300–−100）：提高偏空池權重；慎追昨強勢高位。\n\n### 2. 選股規則（v1 硬性）\n- 價 10.0–150.0｜量≥6000 張｜額≥5 億｜當沖≥25%｜振幅≥5%（前收）\n- 排除：注意股 12／處置 10\n- 觀察池檔數：10（top 輸出）\n\n### 3. 觀察池（含點位）\n| 代號 | 名稱 | 收盤 | 漲跌% | 爆大量 | 均價 | K棒 | 法人 | 分點 | 綜評分 | 偏向 | S | R | 註 |\n|---|---|---:|---:|---|---:|---|---:|---|---:|---|---:|---:|---|\n| 3701 | 大眾控 | 64.10 | 9.95 | n/a | 61.74 | 近漲停 | +6.6% | B18/S8 | 90 | 中性 | 57.00 | 64.10 | 夜盤背離、近漲停 |\n| 4916 | 事欣科 | 107.50 | 4.37 | n/a | 106.53 | - | -4.8% | B5/S7 | 86 | 偏空* | 99.90 | 112.00 | 夜盤背離 |\n| 2484 | 希華 | 59.70 | 6.23 | n/a | 59.57 | - | -7.7% | B5/S8 | 82 | 偏空* | 55.40 | 61.80 | 夜盤背離 |\n| 6456 | GIS-KY | 63.60 | 2.75 | n/a | 63.64 | 長下影 | -0.5% | B6/S19 | 80 | 偏空* | 62.10 | 65.20 | 長下影 |\n| 2359 | 所羅門 | 95.30 | 7.81 | 爆大量(漲) | 95.05 | - | +5.8% | B10/S4 | 79 | 中性 | 86.50 | 97.20 | 夜盤背離 |\n| 4919 | 新唐 | 103.00 | -4.19 | 爆大量(跌) | 103.52 | 長上影 | -7.7% | B8/S18 | 77 | 偏空 | 100.50 | 107.00 | 長上影 |\n| 2344 | 華邦電 | 111.00 | -4.31 | n/a | 110.58 | 長下影 | -10.6% | B7/S17 | 75 | 偏空 | 107.00 | 113.50 | 長下影 |\n| 3706 | 神達 | 60.50 | 6.51 | n/a | 60.08 | - | +33.3% | B38/S11 | 75 | 中性 | 56.70 | 61.50 | 夜盤背離 |\n| 3715 | 定穎投控 | 144.50 | -0.69 | n/a | 145.21 | 長下影 | -20.9% | B7/S21 | 74 | 偏空 | 139.50 | 149.00 | 長下影 |\n| 6770 | 力積電 | 51.20 | 3.33 | n/a | 50.19 | - | +14.7% | B14/S4 | 71 | 中性 | 48.20 | 51.20 | 夜盤背離 |\n\n**點位口徑**：壓力＝昨高、支撐＝昨低；均價＝成交額÷成交股數，可當箱內中軸。\n**爆大量**＝當日量 ≥ 近 15 交易日均量 × 2；否則 n/a。漲紅跌綠。\n**法人**＝三大法人淨買佔成交%；**分點**＝前5買超／賣超佔比。偏向 `*`＝夜盤微調。\n\n### 4. 操作紀律\n- 只做觀察池，不保證方向；開盤 15 分鐘量能不足則降倉。\n- 當沖嚴設停損；高當沖率＋高振幅常為隔日沖雜訊。\n- 本報告不構成投資建議。\n\n_engine: twse_screener v1 + daytrade_report_0730 · deliver ready_",
@@ -1908,9 +1968,15 @@
     "special_reference_detector": "unavailable",
     "note": "support_obs/resistance_obs 仍為昨低／昨高；影子點位見 support_shadow／resistance_shadow"
   },
+  "open_structure": {
+    "label": "開盤結構偏向",
+    "calculation_version": "open_structure_0905_v1",
+    "session_date": "20261209",
+    "note": "開盤結構偏向；非正式進場單。support_obs／resistance_obs／vwap／綜評分未改"
+  },
   "tracker": {
     "id": "20261208",
-    "updated_at": "2026-12-09T07:32:56",
+    "updated_at": "2026-12-09T09:05:25",
     "source": "daytrade_report_0730"
   }
 }
