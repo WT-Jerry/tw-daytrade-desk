@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-10T09:05:24+08:00",
+  "updated_at": "2026-12-11T07:32:25+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261204",
+  "cutoff": "20261205",
   "entries": [
+    {
+      "date": "20261210",
+      "generated_at": "2026-12-11T07:32:25",
+      "gate_tag": "高波動警戒（大跌）",
+      "gate_advice": "|Δ|=1273≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
+      "index_change": -1273.0,
+      "index_change_pct": "-3.27%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "2374 佳能",
+        "2610 華航",
+        "3704 合勤控",
+        "1802 台玻",
+        "2359 所羅門"
+      ],
+      "file": "data/reports/20261210.json"
+    },
     {
       "date": "20261209",
       "generated_at": "2026-12-10T07:32:16",
@@ -63,5 +82,5 @@
       "file": "data/reports/20261207.json"
     }
   ],
-  "count": 3
+  "count": 4
 }
