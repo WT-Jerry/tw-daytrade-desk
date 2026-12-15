@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-15T09:06:00+08:00",
+  "updated_at": "2026-12-16T07:31:31+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261209",
+  "cutoff": "20261210",
   "entries": [
+    {
+      "date": "20261215",
+      "generated_at": "2026-12-16T07:31:31",
+      "gate_tag": "偏空",
+      "gate_advice": "夜盤／參考 -196（−300–−100）：提高偏空池權重；慎追昨強勢高位。",
+      "index_change": -196.0,
+      "index_change_pct": "-0.54%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "3149 正達",
+        "8039 台虹",
+        "3029 零壹",
+        "6416 瑞祺電通",
+        "2413 環科"
+      ],
+      "file": "data/reports/20261215.json"
+    },
     {
       "date": "20261214",
       "generated_at": "2026-12-15T07:31:52",
@@ -42,25 +61,6 @@
         "2316 楠梓電"
       ],
       "file": "data/reports/20261211.json"
-    },
-    {
-      "date": "20261210",
-      "generated_at": "2026-12-11T07:32:25",
-      "gate_tag": "高波動警戒（大跌）",
-      "gate_advice": "|Δ|=1273≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
-      "index_change": -1273.0,
-      "index_change_pct": "-3.27%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "2374 佳能",
-        "2610 華航",
-        "3704 合勤控",
-        "1802 台玻",
-        "2359 所羅門"
-      ],
-      "file": "data/reports/20261210.json"
     }
   ],
   "count": 3
