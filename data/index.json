@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-16T09:05:23+08:00",
+  "updated_at": "2026-12-17T07:31:41+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261210",
+  "cutoff": "20261211",
   "entries": [
+    {
+      "date": "20261216",
+      "generated_at": "2026-12-17T07:31:41",
+      "gate_tag": "高波動警戒（大漲）",
+      "gate_advice": "|Δ|=935≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
+      "index_change": 935.0,
+      "index_change_pct": "+2.53%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "8039 台虹",
+        "3149 正達",
+        "2337 旺宏",
+        "6770 力積電",
+        "3481 群創"
+      ],
+      "file": "data/reports/20261216.json"
+    },
     {
       "date": "20261215",
       "generated_at": "2026-12-16T07:31:31",
@@ -42,25 +61,6 @@
         "2618 長榮航"
       ],
       "file": "data/reports/20261214.json"
-    },
-    {
-      "date": "20261211",
-      "generated_at": "2026-12-14T07:31:49",
-      "gate_tag": "高波動警戒（大漲）",
-      "gate_advice": "|Δ|=779≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。｜週一：美股那指／費半取得失敗，不否決夜盤。",
-      "index_change": 779.0,
-      "index_change_pct": "+2.13%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "1795 美時",
-        "3029 零壹",
-        "9933 中鼎",
-        "2471 資通",
-        "2316 楠梓電"
-      ],
-      "file": "data/reports/20261211.json"
     }
   ],
   "count": 3
