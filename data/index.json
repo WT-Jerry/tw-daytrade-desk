@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-18T09:05:23+08:00",
+  "updated_at": "2026-12-21T07:32:04+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261212",
+  "cutoff": "20261215",
   "entries": [
+    {
+      "date": "20261218",
+      "generated_at": "2026-12-21T07:32:04",
+      "gate_tag": "高波動警戒（大漲）",
+      "gate_advice": "|Δ|=842≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。｜週一：美股那指／費半取得失敗，不否決夜盤。",
+      "index_change": 842.0,
+      "index_change_pct": "+2.17%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "2465 麗臺",
+        "6919 康霈*",
+        "3704 合勤控",
+        "3022 威強電",
+        "4916 事欣科"
+      ],
+      "file": "data/reports/20261218.json"
+    },
     {
       "date": "20261217",
       "generated_at": "2026-12-18T07:31:45",
@@ -42,45 +61,7 @@
         "3481 群創"
       ],
       "file": "data/reports/20261216.json"
-    },
-    {
-      "date": "20261215",
-      "generated_at": "2026-12-16T07:31:31",
-      "gate_tag": "偏空",
-      "gate_advice": "夜盤／參考 -196（−300–−100）：提高偏空池權重；慎追昨強勢高位。",
-      "index_change": -196.0,
-      "index_change_pct": "-0.54%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "3149 正達",
-        "8039 台虹",
-        "3029 零壹",
-        "6416 瑞祺電通",
-        "2413 環科"
-      ],
-      "file": "data/reports/20261215.json"
-    },
-    {
-      "date": "20261214",
-      "generated_at": "2026-12-15T07:31:52",
-      "gate_tag": "高波動警戒（大跌）",
-      "gate_advice": "|Δ|=474≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
-      "index_change": -474.0,
-      "index_change_pct": "-1.28%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "1802 台玻",
-        "3029 零壹",
-        "1795 美時",
-        "3605 宏致",
-        "2618 長榮航"
-      ],
-      "file": "data/reports/20261214.json"
     }
   ],
-  "count": 4
+  "count": 3
 }
