@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-21T09:05:58+08:00",
+  "updated_at": "2026-12-22T07:31:48+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261215",
+  "cutoff": "20261216",
   "entries": [
+    {
+      "date": "20261221",
+      "generated_at": "2026-12-22T07:31:48",
+      "gate_tag": "中性",
+      "gate_advice": "|Δ|=12<100：中性盤，多空皆可，重個股結構與開盤量能。",
+      "index_change": -12.0,
+      "index_change_pct": "-0.03%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "4540 全球傳動",
+        "2465 麗臺",
+        "4526 東台",
+        "3704 合勤控",
+        "1597 直得"
+      ],
+      "file": "data/reports/20261221.json"
+    },
     {
       "date": "20261218",
       "generated_at": "2026-12-21T07:32:04",
@@ -42,25 +61,6 @@
         "2344 華邦電"
       ],
       "file": "data/reports/20261217.json"
-    },
-    {
-      "date": "20261216",
-      "generated_at": "2026-12-17T07:31:41",
-      "gate_tag": "高波動警戒（大漲）",
-      "gate_advice": "|Δ|=935≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
-      "index_change": 935.0,
-      "index_change_pct": "+2.53%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "8039 台虹",
-        "3149 正達",
-        "2337 旺宏",
-        "6770 力積電",
-        "3481 群創"
-      ],
-      "file": "data/reports/20261216.json"
     }
   ],
   "count": 3
