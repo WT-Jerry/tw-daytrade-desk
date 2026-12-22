@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-22T09:05:54+08:00",
+  "updated_at": "2026-12-23T07:31:33+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261216",
+  "cutoff": "20261217",
   "entries": [
+    {
+      "date": "20261222",
+      "generated_at": "2026-12-23T07:31:33",
+      "gate_tag": "高波動警戒（大跌）",
+      "gate_advice": "|Δ|=334≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
+      "index_change": -334.0,
+      "index_change_pct": "-0.86%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "2316 楠梓電",
+        "2332 友訊",
+        "4906 正文",
+        "1597 直得",
+        "4919 新唐"
+      ],
+      "file": "data/reports/20261222.json"
+    },
     {
       "date": "20261221",
       "generated_at": "2026-12-22T07:31:48",
@@ -42,25 +61,6 @@
         "4916 事欣科"
       ],
       "file": "data/reports/20261218.json"
-    },
-    {
-      "date": "20261217",
-      "generated_at": "2026-12-18T07:31:45",
-      "gate_tag": "高波動警戒（大漲）",
-      "gate_advice": "|Δ|=1538≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
-      "index_change": 1538.0,
-      "index_change_pct": "+3.99%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "4916 事欣科",
-        "3704 合勤控",
-        "8926 台汽電",
-        "2355 敬鵬",
-        "2344 華邦電"
-      ],
-      "file": "data/reports/20261217.json"
     }
   ],
   "count": 3
