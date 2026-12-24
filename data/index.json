@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-24T09:05:23+08:00",
+  "updated_at": "2026-12-25T07:31:36+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261218",
+  "cutoff": "20261219",
   "entries": [
+    {
+      "date": "20261224",
+      "generated_at": "2026-12-25T07:31:36",
+      "gate_tag": "偏空",
+      "gate_advice": "夜盤／參考 -299（−300–−100）：提高偏空池權重；慎追昨強勢高位。",
+      "index_change": -299.0,
+      "index_change_pct": "-0.78%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "2359 所羅門",
+        "3605 宏致",
+        "4916 事欣科",
+        "2344 華邦電",
+        "2374 佳能"
+      ],
+      "file": "data/reports/20261224.json"
+    },
     {
       "date": "20261223",
       "generated_at": "2026-12-24T07:31:37",
@@ -63,5 +82,5 @@
       "file": "data/reports/20261221.json"
     }
   ],
-  "count": 3
+  "count": 4
 }
