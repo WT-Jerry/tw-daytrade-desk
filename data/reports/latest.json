@@ -336,7 +336,13 @@
             "rolling_high_15d"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "3605",
@@ -517,7 +523,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "4916",
@@ -700,7 +712,13 @@
             "vwap"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "2344",
@@ -877,7 +895,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "2374",
@@ -1061,7 +1085,13 @@
             "rolling_high_15d"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "3702",
@@ -1226,7 +1256,13 @@
             "pivot_r1"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "2548",
@@ -1405,7 +1441,13 @@
             "vwap"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "2105",
@@ -1570,7 +1612,13 @@
             "rolling_low_15d"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "2367",
@@ -1749,7 +1797,13 @@
             "unfilled_gap_near_edge"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     },
     {
       "code": "2468",
@@ -1925,7 +1979,13 @@
             "vwap"
           ]
         }
-      ]
+      ],
+      "open_structure_bias": "insufficient_data",
+      "open_structure_zh": "資料不足",
+      "open_structure_event": "none",
+      "open_structure_reason": "抓取失敗",
+      "open_structure_confidence": "low",
+      "open_structure_space_insufficient": false
     }
   ],
   "report_text": "[FINANCE]\n**每日當沖觀察報告（07:30）** · 資料日 `D=20261224`\n產出時間：2026-12-25 07:31:36\n\n### 1. 大盤／夜盤情境\n- 來源：台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）\n- 參考價：38,002｜昨收：38,287｜漲跌：**-299**（-0.78%）\n- 區間：開 38,190／高 38,746／低 37,901\n- 情境標籤：**偏空**\n- 操作建議：夜盤／參考 -299（−300–−100）：提高偏空池權重；慎追昨強勢高位。\n\n### 2. 選股規則（v1 硬性）\n- 價 10.0–150.0｜量≥6000 張｜額≥5 億｜當沖≥25%｜振幅≥5%（前收）\n- 排除：注意股 19／處置 2\n- 觀察池檔數：10（top 輸出）\n\n### 3. 觀察池（含點位）\n| 代號 | 名稱 | 收盤 | 漲跌% | 爆大量 | 均價 | K棒 | 法人 | 分點 | 綜評分 | 偏向 | S | R | 註 |\n|---|---|---:|---:|---|---:|---|---:|---|---:|---|---:|---:|---|\n| 2359 | 所羅門 | 122.00 | 9.91 | n/a | 116.42 | 近漲停 | +7.2% | B13/S3 | 86 | 中性 | 109.50 | 122.00 | 夜盤背離、近漲停 |\n| 3605 | 宏致 | 97.30 | -2.60 | n/a | 98.40 | - | -5.5% | B7/S13 | 75 | 偏空 | 96.10 | 101.50 | - |\n| 4916 | 事欣科 | 104.50 | -1.88 | n/a | 105.84 | - | -4.0% | B3/S7 | 74 | 偏空 | 103.00 | 110.00 | - |\n| 2344 | 華邦電 | 98.10 | -1.90 | n/a | 99.40 | - | -7.4% | B7/S16 | 67 | 偏空 | 97.90 | 103.00 | - |\n| 2374 | 佳能 | 59.70 | 0.34 | n/a | 60.14 | - | -10.2% | B3/S10 | 63 | 偏空 | 58.70 | 61.70 | - |\n| 3702 | 大聯大 | 94.70 | 8.23 | 爆大量(漲) | 94.01 | - | +17.1% | B48/S26 | 62 | 中性 | 88.30 | 96.20 | 夜盤背離 |\n| 2548 | 華固 | 117.50 | 2.17 | n/a | 115.75 | - | +33.9% | B56/S17 | 62 | 中性 | 111.00 | 117.50 | 夜盤背離 |\n| 2105 | 正新 | 29.95 | 8.12 | 爆大量(漲) | 29.17 | - | +13.1% | B31/S23 | 60 | 中性 | 27.90 | 29.95 | 夜盤背離 |\n| 2367 | 燿華 | 36.40 | 2.10 | n/a | 36.41 | - | -9.8% | B5/S9 | 59 | 偏空 | 35.40 | 37.65 | - |\n| 2468 | 華經 | 66.40 | -5.14 | n/a | 68.70 | - | +2.1% | B3/S2 | 58 | 偏空 | 65.50 | 71.80 | - |\n\n**點位口徑**：壓力＝昨高、支撐＝昨低；均價＝成交額÷成交股數，可當箱內中軸。\n**爆大量**＝當日量 ≥ 近 15 交易日均量 × 2；否則 n/a。漲紅跌綠。\n**法人**＝三大法人淨買佔成交%；**分點**＝前5買超／賣超佔比。偏向 `*`＝夜盤微調。\n\n### 4. 操作紀律\n- 只做觀察池，不保證方向；開盤 15 分鐘量能不足則降倉。\n- 當沖嚴設停損；高當沖率＋高振幅常為隔日沖雜訊。\n- 本報告不構成投資建議。\n\n_engine: twse_screener v1 + daytrade_report_0730 · deliver ready_",
@@ -1934,9 +1994,15 @@
     "special_reference_detector": "unavailable",
     "note": "support_obs/resistance_obs 仍為昨低／昨高；影子點位見 support_shadow／resistance_shadow"
   },
+  "open_structure": {
+    "label": "開盤結構偏向",
+    "calculation_version": "open_structure_0905_v1",
+    "session_date": "20261225",
+    "note": "開盤結構偏向；非正式進場單。support_obs／resistance_obs／vwap／綜評分未改"
+  },
   "tracker": {
     "id": "20261224",
-    "updated_at": "2026-12-25T07:31:36",
+    "updated_at": "2026-12-25T09:06:33",
     "source": "daytrade_report_0730"
   }
 }
