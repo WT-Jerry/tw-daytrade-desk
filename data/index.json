@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-25T09:06:33+08:00",
+  "updated_at": "2026-12-28T07:31:20+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261219",
+  "cutoff": "20261222",
   "entries": [
     {
       "date": "20261224",
-      "generated_at": "2026-12-25T07:31:36",
+      "generated_at": "2026-12-28T07:31:20",
       "gate_tag": "偏空",
-      "gate_advice": "夜盤／參考 -299（−300–−100）：提高偏空池權重；慎追昨強勢高位。",
+      "gate_advice": "夜盤／參考 -299（−300–−100）：提高偏空池權重；慎追昨強勢高位。｜週一：美股那指／費半取得失敗，不否決夜盤。",
       "index_change": -299.0,
       "index_change_pct": "-0.78%",
       "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
@@ -42,45 +42,7 @@
         "2465 麗臺"
       ],
       "file": "data/reports/20261223.json"
-    },
-    {
-      "date": "20261222",
-      "generated_at": "2026-12-23T07:31:33",
-      "gate_tag": "高波動警戒（大跌）",
-      "gate_advice": "|Δ|=334≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
-      "index_change": -334.0,
-      "index_change_pct": "-0.86%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "2316 楠梓電",
-        "2332 友訊",
-        "4906 正文",
-        "1597 直得",
-        "4919 新唐"
-      ],
-      "file": "data/reports/20261222.json"
-    },
-    {
-      "date": "20261221",
-      "generated_at": "2026-12-22T07:31:48",
-      "gate_tag": "中性",
-      "gate_advice": "|Δ|=12<100：中性盤，多空皆可，重個股結構與開盤量能。",
-      "index_change": -12.0,
-      "index_change_pct": "-0.03%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "4540 全球傳動",
-        "2465 麗臺",
-        "4526 東台",
-        "3704 合勤控",
-        "1597 直得"
-      ],
-      "file": "data/reports/20261221.json"
     }
   ],
-  "count": 4
+  "count": 2
 }
