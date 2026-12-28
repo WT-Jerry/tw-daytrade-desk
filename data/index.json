@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-28T09:05:23+08:00",
+  "updated_at": "2026-12-29T07:31:39+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261222",
+  "cutoff": "20261223",
   "entries": [
+    {
+      "date": "20261228",
+      "generated_at": "2026-12-29T07:31:39",
+      "gate_tag": "高波動警戒（大漲）",
+      "gate_advice": "|Δ|=644≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
+      "index_change": 644.0,
+      "index_change_pct": "+1.70%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "6108 競國",
+        "3704 合勤控",
+        "4540 全球傳動",
+        "1597 直得",
+        "3715 定穎投控"
+      ],
+      "file": "data/reports/20261228.json"
+    },
     {
       "date": "20261224",
       "generated_at": "2026-12-28T07:31:20",
@@ -23,25 +42,6 @@
         "2374 佳能"
       ],
       "file": "data/reports/20261224.json"
-    },
-    {
-      "date": "20261223",
-      "generated_at": "2026-12-24T07:31:37",
-      "gate_tag": "高波動警戒（大漲）",
-      "gate_advice": "|Δ|=798≥300：防熱門股開高走低／利多出盡。名單可留，降低「強進場」語氣。",
-      "index_change": 798.0,
-      "index_change_pct": "+2.14%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "2328 廣宇",
-        "3605 宏致",
-        "4906 正文",
-        "2355 敬鵬",
-        "2465 麗臺"
-      ],
-      "file": "data/reports/20261223.json"
     }
   ],
   "count": 2
