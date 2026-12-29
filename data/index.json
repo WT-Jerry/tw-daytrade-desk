@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-29T09:05:23+08:00",
+  "updated_at": "2026-12-30T07:31:37+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261223",
+  "cutoff": "20261224",
   "entries": [
+    {
+      "date": "20261229",
+      "generated_at": "2026-12-30T07:31:37",
+      "gate_tag": "高波動警戒（大跌）",
+      "gate_advice": "|Δ|=370≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
+      "index_change": -370.0,
+      "index_change_pct": "-0.95%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "3022 威強電",
+        "3704 合勤控",
+        "3016 嘉晶",
+        "4938 和碩",
+        "1536 和大"
+      ],
+      "file": "data/reports/20261229.json"
+    },
     {
       "date": "20261228",
       "generated_at": "2026-12-29T07:31:39",
@@ -23,25 +42,6 @@
         "3715 定穎投控"
       ],
       "file": "data/reports/20261228.json"
-    },
-    {
-      "date": "20261224",
-      "generated_at": "2026-12-28T07:31:20",
-      "gate_tag": "偏空",
-      "gate_advice": "夜盤／參考 -299（−300–−100）：提高偏空池權重；慎追昨強勢高位。｜週一：美股那指／費半取得失敗，不否決夜盤。",
-      "index_change": -299.0,
-      "index_change_pct": "-0.78%",
-      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-      "count": 10,
-      "relaxed": false,
-      "top_codes": [
-        "2359 所羅門",
-        "3605 宏致",
-        "4916 事欣科",
-        "2344 華邦電",
-        "2374 佳能"
-      ],
-      "file": "data/reports/20261224.json"
     }
   ],
   "count": 2
