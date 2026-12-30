@@ -1,28 +1,28 @@
 {
   "ok": true,
-  "generated_at": "2026-12-30T07:31:37",
-  "screen_date": "20261229",
+  "generated_at": "2026-12-31T07:33:02",
+  "screen_date": "20261230",
   "index": {
     "ok": true,
     "source": "cmoney_txf1",
     "url": "https://www.cmoney.tw/forum/futures/TXF1?s=p",
-    "fetched_at": "2026-12-30T07:31:34",
-    "open": 39079.0,
-    "high": 39303.0,
-    "low": 38613.0,
-    "avg": 38930.16,
-    "prev_close": 39079.0,
-    "change": -370.0,
-    "change_pct": "-0.95%",
-    "bid": 38719.0,
-    "ask": 38733.0,
-    "last": 38726.0,
+    "fetched_at": "2026-12-31T07:32:59",
+    "open": 39178.0,
+    "high": 39358.0,
+    "low": 38215.0,
+    "avg": 38834.46,
+    "prev_close": 39190.0,
+    "change": -720.0,
+    "change_pct": "-1.84%",
+    "bid": 38471.0,
+    "ask": 38472.0,
+    "last": 38471.5,
     "label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
-    "gate_input": -370.0
+    "gate_input": -720.0
   },
   "gate": {
     "tag": "高波動警戒（大跌）",
-    "advice": "|Δ|=370≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
+    "advice": "|Δ|=720≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
     "bias_boost": "short",
     "extreme": true
   },
@@ -40,13 +40,13 @@
     "sources": [
       {
         "name": "STOCK_DAY_ALL",
-        "date": "20261229",
+        "date": "20261230",
         "n": 1406
       },
       {
         "name": "TWTB4U",
-        "date": "20261229",
-        "n": 1260
+        "date": "20261230",
+        "n": 1256
       },
       {
         "name": "t187ap03_L_shares",
@@ -54,22 +54,23 @@
       },
       {
         "name": "avg_volume_5d_prior",
-        "date": "20261229",
-        "n": 23214,
+        "date": "20261230",
+        "n": 23386,
         "days_used": [
+          "20261229",
           "20261228",
           "20261224",
           "20261223",
-          "20261222",
-          "20261221"
+          "20261222"
         ],
         "n_days": 5
       },
       {
         "name": "avg_volume_15d_prior",
-        "date": "20261229",
-        "n": 10305,
+        "date": "20261230",
+        "n": 10472,
         "days_used": [
+          "20261229",
           "20261228",
           "20261224",
           "20261223",
@@ -83,8 +84,7 @@
           "20261211",
           "20261210",
           "20261209",
-          "20261208",
-          "20261207"
+          "20261208"
         ],
         "n_days": 15,
         "lookback_days": 15,
@@ -93,32 +93,33 @@
       },
       {
         "name": "notice_attention",
-        "date": "20261229",
-        "n": 12
+        "date": "20261230",
+        "n": 9
       },
       {
         "name": "punish_disposition",
-        "date": "20261229",
-        "n": 1
+        "date": "20261230",
+        "n": 5
       },
       {
         "name": "T86_institutional",
-        "date": "20261229",
-        "n": 1066,
-        "merged": 1066
+        "date": "20261230",
+        "n": 1044,
+        "merged": 1044
       },
       {
         "name": "broker_branch_top",
-        "date": "20261229",
-        "n": 16
+        "date": "20261230",
+        "n": 14
       }
     ],
     "excluded_in_universe": {
-      "attention": 12,
-      "disposition": 1
+      "attention": 7,
+      "disposition": 5
     },
     "avg_volume": {
       "days_used": [
+        "20261229",
         "20261228",
         "20261224",
         "20261223",
@@ -132,13 +133,12 @@
         "20261211",
         "20261210",
         "20261209",
-        "20261208",
-        "20261207"
+        "20261208"
       ],
       "n_days": 15,
       "lookback_days": 15,
       "min_days": 1,
-      "n_codes": 30783,
+      "n_codes": 31096,
       "skipped_weekend": [
         "20261227",
         "20261226",
@@ -170,287 +170,102 @@
   },
   "results": [
     {
-      "code": "3022",
-      "name": "威強電",
-      "date": "20261229",
-      "market": "TWSE",
-      "close": 102.5,
-      "open": 96.8,
-      "high": 103.0,
-      "low": 95.0,
-      "prev_close": 94.3,
-      "change_pct": 0.087,
-      "amplitude": 0.0848,
-      "volume_lots": 8114.89,
-      "turnover_value": 813018067,
-      "daytrade_rate": 0.4895,
-      "daytrade_shares": 3972000,
-      "daytrade_buy_value": 395407900.0,
-      "daytrade_sell_value": 397806800.0,
-      "close_position": 0.9375,
-      "turnover_rate": 0.045951,
-      "avg_volume_5d_lots": 4492.79,
-      "volume_ratio": 1.806,
-      "quality_score": 93.0,
-      "score_breakdown": {
-        "turnover_rate": 8.0,
-        "rel_volume": 10.0,
-        "abs_change": 8.0,
-        "close_pos_strong": 7.0,
-        "daytrade_rate": 15.0,
-        "daytrade_amount": 5.0,
-        "inst_buy": 12.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0,
-        "broker_daytrade": 8.0
-      },
-      "bias_hint": "中性",
-      "support_obs": 95.0,
-      "resistance_obs": 103.0,
-      "notes": [
-        "週轉率4.60%",
-        "量比1.81x",
-        "法人買超13.7%",
-        "爆大量(漲)",
-        "分點買超18.8%",
-        "分點賣超6.0%",
-        "隔日沖券商:新加坡商瑞銀",
-        "缺口反轉風險"
-      ],
-      "relaxed": false,
-      "shares_outstanding": 176597790.0,
-      "vwap": 100.19,
-      "upper_wick_frac": 0.062,
-      "lower_wick_frac": 0.225,
-      "body_frac": 0.713,
-      "wick_tag": "",
-      "near_limit": "",
-      "inst_net_lots": 1113.8,
-      "inst_net_ratio": 0.137,
-      "inst_foreign_lots": 977.27,
-      "inst_trust_lots": -14.68,
-      "broker_top5_buy_lots": 1529.0,
-      "broker_top5_buy_ratio": 0.188,
-      "broker_top5_sell_lots": 486.0,
-      "broker_top5_sell_ratio": 0.06,
-      "broker_top_buy": "新加坡商瑞銀",
-      "broker_top_sell": "凱基-台北",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 3661.45,
-      "volume_ratio_15d": 2.216,
-      "surge_volume": true,
-      "surge_volume_label": "爆大量(漲)",
-      "surge_volume_dir": "up",
-      "daytrade_rate_pct": 48.95,
-      "amplitude_pct": 8.48,
-      "change_pct_display": 8.7,
-      "close_pos_pct": 93.8,
-      "turnover_rate_pct": 4.595,
-      "night_flags": [
-        "夜盤背離",
-        "缺口反轉風險"
-      ],
-      "support_shadow": 100.0,
-      "resistance_shadow": 105.5,
-      "support_status": "ok",
-      "resistance_status": "ok",
-      "support_shadow_meta": {
-        "source": "vwap",
-        "role": "cost",
-        "raw_sources": [
-          "vwap"
-        ],
-        "unique_families": [
-          "cost"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 2.5,
-        "normalized_distance": 0.458115,
-        "consumed": false,
-        "confirmation_tags": [
-          "100"
-        ],
-        "selection_reason": "best_valid_candidate"
-      },
-      "resistance_shadow_meta": {
-        "source": "pivot_r1",
-        "role": "derived",
-        "raw_sources": [
-          "pivot_r1"
-        ],
-        "unique_families": [
-          "prev_day_structure"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 3.0,
-        "normalized_distance": 0.549738,
-        "consumed": false,
-        "confirmation_tags": [
-          "106"
-        ],
-        "selection_reason": "best_valid_candidate"
-      },
-      "engine_status": "completed",
-      "calculation_version": "sr_shadow_v1",
-      "volatility_source": "atr14_sma",
-      "volatility_value": 5.457142857142856,
-      "sample_count": 14,
-      "estimated_upper_limit": 113.0,
-      "estimated_lower_limit": 92.3,
-      "price_limit_source": "calculated_from_previous_close",
-      "price_limit_verified": false,
-      "special_reference_detector": "unavailable",
-      "evaluation_eligible": true,
-      "fallback_used": false,
-      "pivot_p": 100.166667,
-      "risk_tags": [],
-      "merge_distance": 0.5,
-      "consumed_threshold": 1.5,
-      "excluded_candidates_and_reasons": [
-        {
-          "source": "rolling_low_15d",
-          "price": 70.8,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 89.0,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "previous_day_low",
-          "price": 95.0,
-          "reason": "out_of_range",
-          "raw_sources": [
-            "previous_day_low"
-          ]
-        },
-        {
-          "source": "pivot_s1",
-          "price": 97.3,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_s1"
-          ]
-        },
-        {
-          "source": "rolling_high_15d",
-          "price": 98.4,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "rolling_high_15d"
-          ]
-        },
-        {
-          "source": "previous_day_high",
-          "price": 103.0,
-          "reason": "consumed",
-          "side": "resistance",
-          "band": "consumed",
-          "consumed": true,
-          "raw_sources": [
-            "previous_day_high"
-          ]
-        }
-      ],
-      "open_structure_bias": "bullish_watch",
-      "open_structure_zh": "偏多觀察",
-      "open_structure_event": "false_breakdown",
-      "open_structure_reason": "第一根假跌破105.5後收在上方，偏多觀察；量能無同時段可比",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
-    },
-    {
       "code": "3704",
       "name": "合勤控",
-      "date": "20261229",
+      "date": "20261230",
       "market": "TWSE",
-      "close": 56.0,
-      "open": 52.8,
-      "high": 57.7,
-      "low": 51.7,
-      "prev_close": 52.5,
-      "change_pct": 0.0667,
-      "amplitude": 0.1143,
-      "volume_lots": 35446.69,
-      "turnover_value": 1949159438,
-      "daytrade_rate": 0.6126,
-      "daytrade_shares": 21713000,
-      "daytrade_buy_value": 1185968500.0,
-      "daytrade_sell_value": 1191277900.0,
-      "close_position": 0.7167,
-      "turnover_rate": 0.085322,
-      "avg_volume_5d_lots": 44769.26,
-      "volume_ratio": 0.792,
-      "quality_score": 86.0,
+      "close": 58.8,
+      "open": 57.3,
+      "high": 61.6,
+      "low": 56.7,
+      "prev_close": 56.0,
+      "change_pct": 0.05,
+      "amplitude": 0.0875,
+      "volume_lots": 72474.25,
+      "turnover_value": 4294539261,
+      "daytrade_rate": 0.7372,
+      "daytrade_shares": 53425000,
+      "daytrade_buy_value": 3165903700.0,
+      "daytrade_sell_value": 3166742200.0,
+      "close_position": 0.4286,
+      "turnover_rate": 0.17445,
+      "avg_volume_5d_lots": 47687.27,
+      "volume_ratio": 1.52,
+      "quality_score": 72.0,
       "score_breakdown": {
         "turnover_rate": 15.0,
+        "rel_volume": 10.0,
         "abs_change": 8.0,
-        "close_pos_strong": 7.0,
+        "close_pos_weak": 7.0,
         "daytrade_rate": 15.0,
         "daytrade_amount": 5.0,
-        "inst_buy": 8.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0,
-        "broker_daytrade": 8.0
+        "inst_sell": 12.0
       },
-      "bias_hint": "中性",
-      "support_obs": 51.7,
-      "resistance_obs": 57.7,
+      "bias_hint": "偏空*",
+      "support_obs": 56.7,
+      "resistance_obs": 61.6,
       "notes": [
-        "週轉率8.53%",
-        "法人買超4.2%",
-        "分點買超11.8%",
-        "分點賣超7.1%",
-        "隔日沖券商:台灣摩根士丹利",
+        "週轉率17.44%",
+        "量比1.52x",
+        "法人賣超5.1%",
+        "長上影",
+        "爆大量(漲)",
         "缺口反轉風險"
       ],
       "relaxed": false,
       "shares_outstanding": 415444970.0,
-      "vwap": 54.99,
-      "upper_wick_frac": 0.283,
-      "lower_wick_frac": 0.183,
-      "body_frac": 0.533,
-      "wick_tag": "",
+      "vwap": 59.26,
+      "upper_wick_frac": 0.571,
+      "lower_wick_frac": 0.122,
+      "body_frac": 0.306,
+      "wick_tag": "長上影",
       "near_limit": "",
-      "inst_net_lots": 1482.02,
-      "inst_net_ratio": 0.042,
-      "inst_foreign_lots": 1136.84,
-      "inst_trust_lots": 0.0,
-      "broker_top5_buy_lots": 4186.0,
-      "broker_top5_buy_ratio": 0.118,
-      "broker_top5_sell_lots": 2505.0,
-      "broker_top5_sell_ratio": 0.071,
-      "broker_top_buy": "台灣摩根士丹利",
-      "broker_top_sell": "美商高盛",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 31913.9,
-      "volume_ratio_15d": 1.111,
-      "surge_volume": false,
-      "surge_volume_label": "n/a",
-      "surge_volume_dir": "",
-      "daytrade_rate_pct": 61.26,
-      "amplitude_pct": 11.43,
-      "change_pct_display": 6.67,
-      "close_pos_pct": 71.7,
-      "turnover_rate_pct": 8.532,
+      "inst_net_lots": -3710.28,
+      "inst_net_ratio": -0.051,
+      "inst_foreign_lots": -3746.97,
+      "inst_trust_lots": 1.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 32154.03,
+      "volume_ratio_15d": 2.254,
+      "surge_volume": true,
+      "surge_volume_label": "爆大量(漲)",
+      "surge_volume_dir": "up",
+      "daytrade_rate_pct": 73.72,
+      "amplitude_pct": 8.75,
+      "change_pct_display": 5.0,
+      "close_pos_pct": 42.9,
+      "turnover_rate_pct": 17.445,
       "night_flags": [
-        "夜盤背離",
         "缺口反轉風險"
       ],
-      "support_shadow": 55.0,
-      "resistance_shadow": 57.7,
+      "support_shadow": 57.7,
+      "resistance_shadow": 59.3,
       "support_status": "ok",
       "resistance_status": "ok",
       "support_shadow_meta": {
+        "source": "rolling_high_15d",
+        "role": "boundary",
+        "raw_sources": [
+          "rolling_high_15d"
+        ],
+        "unique_families": [
+          "multi_day"
+        ],
+        "family_count": 1,
+        "distance_band": "near",
+        "distance": 1.1,
+        "normalized_distance": 0.254545,
+        "consumed": false,
+        "confirmation_tags": [],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
         "source": "vwap",
         "role": "cost",
         "raw_sources": [
@@ -461,28 +276,8 @@
         ],
         "family_count": 1,
         "distance_band": "near",
-        "distance": 1.0,
-        "normalized_distance": 0.243267,
-        "consumed": false,
-        "confirmation_tags": [
-          "55"
-        ],
-        "selection_reason": "best_valid_candidate"
-      },
-      "resistance_shadow_meta": {
-        "source": "previous_day_high",
-        "role": "boundary",
-        "raw_sources": [
-          "previous_day_high",
-          "rolling_high_15d"
-        ],
-        "unique_families": [
-          "prev_day_structure"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 1.7,
-        "normalized_distance": 0.413553,
+        "distance": 0.5,
+        "normalized_distance": 0.115702,
         "consumed": false,
         "confirmation_tags": [],
         "selection_reason": "best_valid_candidate"
@@ -490,31 +285,31 @@
       "engine_status": "completed",
       "calculation_version": "sr_shadow_v1",
       "volatility_source": "atr14_sma",
-      "volatility_value": 4.110714285714286,
+      "volatility_value": 4.321428571428571,
       "sample_count": 14,
-      "estimated_upper_limit": 61.6,
-      "estimated_lower_limit": 50.4,
+      "estimated_upper_limit": 64.7,
+      "estimated_lower_limit": 52.9,
       "price_limit_source": "calculated_from_previous_close",
       "price_limit_verified": false,
       "special_reference_detector": "unavailable",
       "evaluation_eligible": true,
       "fallback_used": false,
-      "pivot_p": 55.133333,
+      "pivot_p": 59.033333,
       "risk_tags": [],
       "merge_distance": 0.1,
-      "consumed_threshold": 0.32885714285714285,
+      "consumed_threshold": 0.3457142857142857,
       "excluded_candidates_and_reasons": [
         {
           "source": "rolling_low_15d",
-          "price": 38.45,
+          "price": 38.6,
           "reason": "outside_estimated_limit"
         },
         {
           "source": "previous_day_low",
-          "price": 51.7,
+          "price": 56.7,
           "reason": "not_selected",
           "side": "support",
-          "band": "far",
+          "band": "medium",
           "consumed": false,
           "raw_sources": [
             "previous_day_low"
@@ -522,18 +317,29 @@
         },
         {
           "source": "pivot_s1",
-          "price": 52.6,
+          "price": 56.5,
           "reason": "not_selected",
           "side": "support",
-          "band": "far",
+          "band": "medium",
           "consumed": false,
           "raw_sources": [
             "pivot_s1"
           ]
         },
         {
+          "source": "previous_day_high",
+          "price": 61.6,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "previous_day_high"
+          ]
+        },
+        {
           "source": "pivot_r1",
-          "price": 58.6,
+          "price": 61.4,
           "reason": "not_selected",
           "side": "resistance",
           "band": "medium",
@@ -542,100 +348,100 @@
             "pivot_r1"
           ]
         }
-      ],
-      "open_structure_bias": "bullish_watch",
-      "open_structure_zh": "偏多觀察",
-      "open_structure_event": "false_breakdown",
-      "open_structure_reason": "第一根假跌破57.7後收在上方，偏多觀察；量能無同時段可比",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
+      ]
     },
     {
-      "code": "3016",
-      "name": "嘉晶",
-      "date": "20261229",
+      "code": "3605",
+      "name": "宏致",
+      "date": "20261230",
       "market": "TWSE",
-      "close": 78.4,
-      "open": 73.0,
-      "high": 78.4,
-      "low": 73.0,
-      "prev_close": 71.3,
-      "change_pct": 0.0996,
-      "amplitude": 0.0757,
-      "volume_lots": 8718.72,
-      "turnover_value": 674852304,
-      "daytrade_rate": 0.6447,
-      "daytrade_shares": 5621000,
-      "daytrade_buy_value": 434077900.0,
-      "daytrade_sell_value": 436184800.0,
-      "close_position": 1.0,
-      "turnover_rate": 0.029501,
-      "avg_volume_5d_lots": 2624.93,
-      "volume_ratio": 3.322,
-      "quality_score": 85.0,
+      "close": 97.3,
+      "open": 101.0,
+      "high": 104.0,
+      "low": 94.7,
+      "prev_close": 100.5,
+      "change_pct": -0.0318,
+      "amplitude": 0.0925,
+      "volume_lots": 11024.61,
+      "turnover_value": 1090825743,
+      "daytrade_rate": 0.6865,
+      "daytrade_shares": 7568000,
+      "daytrade_buy_value": 749250000.0,
+      "daytrade_sell_value": 749651500.0,
+      "close_position": 0.2796,
+      "turnover_rate": 0.062281,
+      "avg_volume_5d_lots": 5793.07,
+      "volume_ratio": 1.903,
+      "quality_score": 72.0,
       "score_breakdown": {
+        "turnover_rate": 15.0,
         "rel_volume": 10.0,
         "abs_change": 8.0,
-        "close_pos_strong": 7.0,
+        "close_pos_weak": 7.0,
         "daytrade_rate": 15.0,
         "daytrade_amount": 5.0,
-        "inst_sell": 12.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0,
-        "broker_daytrade": 8.0
+        "inst_sell": 12.0
       },
-      "bias_hint": "偏空*",
-      "support_obs": 73.0,
-      "resistance_obs": 78.4,
+      "bias_hint": "偏空",
+      "support_obs": 94.7,
+      "resistance_obs": 104.0,
       "notes": [
-        "量比3.32x",
-        "法人賣超11.8%",
-        "近漲停",
-        "爆大量(漲)",
-        "分點買超12.7%",
-        "分點賣超15.5%",
-        "隔日沖券商:統一-員林",
-        "法人賣超對沖偏多",
-        "缺口反轉風險"
+        "週轉率6.23%",
+        "量比1.90x",
+        "法人賣超8.3%"
       ],
       "relaxed": false,
-      "shares_outstanding": 295541804.0,
-      "vwap": 77.4,
-      "upper_wick_frac": 0.0,
-      "lower_wick_frac": 0.0,
-      "body_frac": 1.0,
+      "shares_outstanding": 177012657.0,
+      "vwap": 98.94,
+      "upper_wick_frac": 0.323,
+      "lower_wick_frac": 0.28,
+      "body_frac": 0.398,
       "wick_tag": "",
-      "near_limit": "近漲停",
-      "inst_net_lots": -1025.85,
-      "inst_net_ratio": -0.118,
-      "inst_foreign_lots": -1056.47,
-      "inst_trust_lots": 0.0,
-      "broker_top5_buy_lots": 1104.0,
-      "broker_top5_buy_ratio": 0.127,
-      "broker_top5_sell_lots": 1350.0,
-      "broker_top5_sell_ratio": 0.155,
-      "broker_top_buy": "統一-員林",
-      "broker_top_sell": "美商高盛",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 2556.94,
-      "volume_ratio_15d": 3.41,
-      "surge_volume": true,
-      "surge_volume_label": "爆大量(漲)",
-      "surge_volume_dir": "up",
-      "daytrade_rate_pct": 64.47,
-      "amplitude_pct": 7.57,
-      "change_pct_display": 9.96,
-      "close_pos_pct": 100.0,
-      "turnover_rate_pct": 2.95,
-      "night_flags": [
-        "夜盤背離",
-        "缺口反轉風險"
-      ],
-      "support_shadow": 77.4,
-      "resistance_shadow": 80.2,
+      "near_limit": "",
+      "inst_net_lots": -915.4,
+      "inst_net_ratio": -0.083,
+      "inst_foreign_lots": -1525.98,
+      "inst_trust_lots": 634.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 6928.91,
+      "volume_ratio_15d": 1.591,
+      "surge_volume": false,
+      "surge_volume_label": "n/a",
+      "surge_volume_dir": "",
+      "daytrade_rate_pct": 68.65,
+      "amplitude_pct": 9.25,
+      "change_pct_display": -3.18,
+      "close_pos_pct": 28.0,
+      "turnover_rate_pct": 6.228,
+      "night_flags": [],
+      "support_shadow": 94.7,
+      "resistance_shadow": 98.9,
       "support_status": "ok",
       "resistance_status": "ok",
       "support_shadow_meta": {
+        "source": "previous_day_low",
+        "role": "boundary",
+        "raw_sources": [
+          "previous_day_low"
+        ],
+        "unique_families": [
+          "prev_day_structure"
+        ],
+        "family_count": 1,
+        "distance_band": "near",
+        "distance": 2.6,
+        "normalized_distance": 0.244788,
+        "consumed": false,
+        "confirmation_tags": [],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
         "source": "vwap",
         "role": "cost",
         "raw_sources": [
@@ -646,25 +452,372 @@
         ],
         "family_count": 1,
         "distance_band": "near",
-        "distance": 1.0,
-        "normalized_distance": 0.160367,
+        "distance": 1.6,
+        "normalized_distance": 0.150639,
         "consumed": false,
-        "confirmation_tags": [],
+        "confirmation_tags": [
+          "99"
+        ],
         "selection_reason": "best_valid_candidate"
       },
-      "resistance_shadow_meta": {
-        "source": "pivot_r1",
-        "role": "derived",
+      "engine_status": "completed",
+      "calculation_version": "sr_shadow_v1",
+      "volatility_source": "atr14_sma",
+      "volatility_value": 10.62142857142857,
+      "sample_count": 14,
+      "estimated_upper_limit": 107.0,
+      "estimated_lower_limit": 87.6,
+      "price_limit_source": "calculated_from_previous_close",
+      "price_limit_verified": false,
+      "special_reference_detector": "unavailable",
+      "evaluation_eligible": true,
+      "fallback_used": false,
+      "pivot_p": 98.666667,
+      "risk_tags": [],
+      "merge_distance": 0.14595,
+      "consumed_threshold": 0.8497142857142856,
+      "excluded_candidates_and_reasons": [
+        {
+          "source": "rolling_high_15d",
+          "price": 120.5,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "pivot_s1",
+          "price": 93.3,
+          "reason": "not_selected",
+          "side": "support",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_s1"
+          ]
+        },
+        {
+          "source": "rolling_low_15d",
+          "price": 87.8,
+          "reason": "not_selected",
+          "side": "support",
+          "band": "far",
+          "consumed": false,
+          "raw_sources": [
+            "rolling_low_15d"
+          ]
+        },
+        {
+          "source": "previous_day_high",
+          "price": 104.0,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "previous_day_high"
+          ]
+        },
+        {
+          "source": "pivot_r1",
+          "price": 102.5,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_r1"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4977",
+      "name": "眾達-KY",
+      "date": "20261230",
+      "market": "TWSE",
+      "close": 139.0,
+      "open": 141.5,
+      "high": 148.0,
+      "low": 137.0,
+      "prev_close": 141.5,
+      "change_pct": -0.0177,
+      "amplitude": 0.0777,
+      "volume_lots": 13029.54,
+      "turnover_value": 1845969405,
+      "daytrade_rate": 0.7495,
+      "daytrade_shares": 9766000,
+      "daytrade_buy_value": 1381627500.0,
+      "daytrade_sell_value": 1383863500.0,
+      "close_position": 0.1818,
+      "turnover_rate": 0.143198,
+      "avg_volume_5d_lots": 3454.25,
+      "volume_ratio": 3.772,
+      "quality_score": 64.0,
+      "score_breakdown": {
+        "turnover_rate": 15.0,
+        "rel_volume": 10.0,
+        "close_pos_weak": 7.0,
+        "daytrade_rate": 15.0,
+        "daytrade_amount": 5.0,
+        "inst_sell": 12.0
+      },
+      "bias_hint": "偏空",
+      "support_obs": 137.0,
+      "resistance_obs": 148.0,
+      "notes": [
+        "週轉率14.32%",
+        "量比3.77x",
+        "法人賣超7.8%",
+        "長上影",
+        "爆大量(跌)"
+      ],
+      "relaxed": false,
+      "shares_outstanding": 90989841.0,
+      "vwap": 141.68,
+      "upper_wick_frac": 0.591,
+      "lower_wick_frac": 0.182,
+      "body_frac": 0.227,
+      "wick_tag": "長上影",
+      "near_limit": "",
+      "inst_net_lots": -1014.22,
+      "inst_net_ratio": -0.078,
+      "inst_foreign_lots": -946.83,
+      "inst_trust_lots": 0.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 3297.23,
+      "volume_ratio_15d": 3.952,
+      "surge_volume": true,
+      "surge_volume_label": "爆大量(跌)",
+      "surge_volume_dir": "down",
+      "daytrade_rate_pct": 74.95,
+      "amplitude_pct": 7.77,
+      "change_pct_display": -1.77,
+      "close_pos_pct": 18.2,
+      "turnover_rate_pct": 14.32,
+      "night_flags": [],
+      "support_shadow": 137.0,
+      "resistance_shadow": 142.0,
+      "support_status": "ok",
+      "resistance_status": "ok",
+      "support_shadow_meta": {
+        "source": "previous_day_low",
+        "role": "boundary",
         "raw_sources": [
-          "pivot_r1"
+          "previous_day_low"
         ],
         "unique_families": [
           "prev_day_structure"
         ],
         "family_count": 1,
         "distance_band": "near",
-        "distance": 1.8,
-        "normalized_distance": 0.28866,
+        "distance": 2.0,
+        "normalized_distance": 0.184211,
+        "consumed": false,
+        "confirmation_tags": [
+          "137"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
+        "source": "rolling_high_15d",
+        "role": "boundary",
+        "raw_sources": [
+          "rolling_high_15d",
+          "vwap"
+        ],
+        "unique_families": [
+          "multi_day",
+          "cost"
+        ],
+        "family_count": 2,
+        "distance_band": "near",
+        "distance": 3.0,
+        "normalized_distance": 0.276316,
+        "consumed": false,
+        "confirmation_tags": [
+          "142"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "engine_status": "completed",
+      "calculation_version": "sr_shadow_v1",
+      "volatility_source": "atr14_sma",
+      "volatility_value": 10.857142857142858,
+      "sample_count": 14,
+      "estimated_upper_limit": 153.0,
+      "estimated_lower_limit": 125.0,
+      "price_limit_source": "calculated_from_previous_close",
+      "price_limit_verified": false,
+      "special_reference_detector": "unavailable",
+      "evaluation_eligible": true,
+      "fallback_used": false,
+      "pivot_p": 141.333333,
+      "risk_tags": [],
+      "merge_distance": 0.5,
+      "consumed_threshold": 1.5,
+      "excluded_candidates_and_reasons": [
+        {
+          "source": "rolling_low_15d",
+          "price": 103.0,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "pivot_s1",
+          "price": 134.5,
+          "reason": "not_selected",
+          "side": "support",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_s1"
+          ]
+        },
+        {
+          "source": "unfilled_gap_near_edge",
+          "price": 133.5,
+          "reason": "not_selected",
+          "side": "support",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "unfilled_gap_near_edge"
+          ]
+        },
+        {
+          "source": "previous_day_high",
+          "price": 148.0,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "far",
+          "consumed": false,
+          "raw_sources": [
+            "previous_day_high"
+          ]
+        },
+        {
+          "source": "pivot_r1",
+          "price": 145.5,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_r1"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3016",
+      "name": "嘉晶",
+      "date": "20261230",
+      "market": "TWSE",
+      "close": 77.7,
+      "open": 79.2,
+      "high": 81.8,
+      "low": 76.1,
+      "prev_close": 78.4,
+      "change_pct": -0.0089,
+      "amplitude": 0.0727,
+      "volume_lots": 15319.62,
+      "turnover_value": 1201402939,
+      "daytrade_rate": 0.7345,
+      "daytrade_shares": 11253000,
+      "daytrade_buy_value": 882857200.0,
+      "daytrade_sell_value": 882560800.0,
+      "close_position": 0.2807,
+      "turnover_rate": 0.051836,
+      "avg_volume_5d_lots": 3656.52,
+      "volume_ratio": 4.19,
+      "quality_score": 64.0,
+      "score_breakdown": {
+        "turnover_rate": 15.0,
+        "rel_volume": 10.0,
+        "close_pos_weak": 7.0,
+        "daytrade_rate": 15.0,
+        "daytrade_amount": 5.0,
+        "inst_sell": 12.0
+      },
+      "bias_hint": "偏空",
+      "support_obs": 76.1,
+      "resistance_obs": 81.8,
+      "notes": [
+        "週轉率5.18%",
+        "量比4.19x",
+        "法人賣超6.2%",
+        "長上影",
+        "爆大量(跌)"
+      ],
+      "relaxed": false,
+      "shares_outstanding": 295541804.0,
+      "vwap": 78.42,
+      "upper_wick_frac": 0.456,
+      "lower_wick_frac": 0.281,
+      "body_frac": 0.263,
+      "wick_tag": "長上影",
+      "near_limit": "",
+      "inst_net_lots": -953.48,
+      "inst_net_ratio": -0.062,
+      "inst_foreign_lots": -954.02,
+      "inst_trust_lots": 0.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 2978.47,
+      "volume_ratio_15d": 5.143,
+      "surge_volume": true,
+      "surge_volume_label": "爆大量(跌)",
+      "surge_volume_dir": "down",
+      "daytrade_rate_pct": 73.45,
+      "amplitude_pct": 7.27,
+      "change_pct_display": -0.89,
+      "close_pos_pct": 28.1,
+      "turnover_rate_pct": 5.184,
+      "night_flags": [],
+      "support_shadow": 76.1,
+      "resistance_shadow": 78.4,
+      "support_status": "ok",
+      "resistance_status": "ok",
+      "support_shadow_meta": {
+        "source": "previous_day_low",
+        "role": "boundary",
+        "raw_sources": [
+          "previous_day_low"
+        ],
+        "unique_families": [
+          "prev_day_structure"
+        ],
+        "family_count": 1,
+        "distance_band": "near",
+        "distance": 1.6,
+        "normalized_distance": 0.252252,
+        "consumed": false,
+        "confirmation_tags": [
+          "76"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
+        "source": "vwap",
+        "role": "cost",
+        "raw_sources": [
+          "vwap"
+        ],
+        "unique_families": [
+          "cost"
+        ],
+        "family_count": 1,
+        "distance_band": "near",
+        "distance": 0.7,
+        "normalized_distance": 0.11036,
         "consumed": false,
         "confirmation_tags": [],
         "selection_reason": "best_valid_candidate"
@@ -672,28 +825,23 @@
       "engine_status": "completed",
       "calculation_version": "sr_shadow_v1",
       "volatility_source": "atr14_sma",
-      "volatility_value": 6.235714285714285,
+      "volatility_value": 6.3428571428571425,
       "sample_count": 14,
-      "estimated_upper_limit": 86.2,
-      "estimated_lower_limit": 70.6,
+      "estimated_upper_limit": 85.5,
+      "estimated_lower_limit": 69.9,
       "price_limit_source": "calculated_from_previous_close",
       "price_limit_verified": false,
       "special_reference_detector": "unavailable",
       "evaluation_eligible": true,
       "fallback_used": false,
-      "pivot_p": 76.6,
+      "pivot_p": 78.533333,
       "risk_tags": [],
-      "merge_distance": 0.11760000000000001,
-      "consumed_threshold": 0.4988571428571428,
+      "merge_distance": 0.11655,
+      "consumed_threshold": 0.5074285714285715,
       "excluded_candidates_and_reasons": [
         {
-          "source": "previous_day_high",
-          "price": 78.4,
-          "reason": "equal_reference"
-        },
-        {
           "source": "rolling_high_15d",
-          "price": 93.7,
+          "price": 89.2,
           "reason": "outside_estimated_limit"
         },
         {
@@ -702,25 +850,36 @@
           "reason": "outside_estimated_limit"
         },
         {
-          "source": "previous_day_low",
-          "price": 73.0,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "previous_day_low"
-          ]
-        },
-        {
           "source": "pivot_s1",
-          "price": 74.8,
+          "price": 75.3,
           "reason": "not_selected",
           "side": "support",
           "band": "medium",
           "consumed": false,
           "raw_sources": [
             "pivot_s1"
+          ]
+        },
+        {
+          "source": "previous_day_high",
+          "price": 81.8,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "previous_day_high"
+          ]
+        },
+        {
+          "source": "pivot_r1",
+          "price": 81.0,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_r1"
           ]
         },
         {
@@ -734,689 +893,82 @@
             "unfilled_gap_near_edge"
           ]
         }
-      ],
-      "open_structure_bias": "bullish_watch",
-      "open_structure_zh": "偏多觀察",
-      "open_structure_event": "gap_up_hold",
-      "open_structure_reason": "跳空站上77.4，偏多觀察；量能無同時段可比",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
+      ]
     },
     {
-      "code": "4938",
-      "name": "和碩",
-      "date": "20261229",
+      "code": "2471",
+      "name": "資通",
+      "date": "20261230",
       "market": "TWSE",
-      "close": 93.2,
-      "open": 91.2,
-      "high": 97.2,
-      "low": 89.8,
-      "prev_close": 89.2,
-      "change_pct": 0.0448,
-      "amplitude": 0.083,
-      "volume_lots": 21940.4,
-      "turnover_value": 2056820556,
-      "daytrade_rate": 0.448,
-      "daytrade_shares": 9830000,
-      "daytrade_buy_value": 913397000.0,
-      "daytrade_sell_value": 923485100.0,
-      "close_position": 0.4595,
-      "turnover_rate": 0.008201,
-      "avg_volume_5d_lots": 5948.34,
-      "volume_ratio": 3.688,
-      "quality_score": 85.0,
-      "score_breakdown": {
-        "rel_volume": 10.0,
-        "abs_change": 8.0,
-        "close_pos_weak": 7.0,
-        "daytrade_rate": 15.0,
-        "daytrade_amount": 5.0,
-        "inst_buy": 12.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0,
-        "broker_daytrade": 8.0
-      },
-      "bias_hint": "中性",
-      "support_obs": 89.8,
-      "resistance_obs": 97.2,
-      "notes": [
-        "量比3.69x",
-        "法人買超19.6%",
-        "長上影",
-        "爆大量(漲)",
-        "分點買超38.3%",
-        "分點賣超17.8%",
-        "隔日沖券商:永豐金證券",
-        "缺口反轉風險"
-      ],
-      "relaxed": false,
-      "shares_outstanding": 2675443927.0,
-      "vwap": 93.75,
-      "upper_wick_frac": 0.541,
-      "lower_wick_frac": 0.189,
-      "body_frac": 0.27,
-      "wick_tag": "長上影",
-      "near_limit": "",
-      "inst_net_lots": 4296.1,
-      "inst_net_ratio": 0.196,
-      "inst_foreign_lots": -1767.78,
-      "inst_trust_lots": 6008.82,
-      "broker_top5_buy_lots": 8414.0,
-      "broker_top5_buy_ratio": 0.383,
-      "broker_top5_sell_lots": 3893.0,
-      "broker_top5_sell_ratio": 0.177,
-      "broker_top_buy": "永豐金證券",
-      "broker_top_sell": "摩根大通",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 5734.86,
-      "volume_ratio_15d": 3.826,
-      "surge_volume": true,
-      "surge_volume_label": "爆大量(漲)",
-      "surge_volume_dir": "up",
-      "daytrade_rate_pct": 44.8,
-      "amplitude_pct": 8.3,
-      "change_pct_display": 4.48,
-      "close_pos_pct": 45.9,
-      "turnover_rate_pct": 0.82,
-      "night_flags": [
-        "缺口反轉風險"
-      ],
-      "support_shadow": 91.5,
-      "resistance_shadow": 93.8,
-      "support_status": "ok",
-      "resistance_status": "ok",
-      "support_shadow_meta": {
-        "source": "rolling_high_15d",
-        "role": "boundary",
-        "raw_sources": [
-          "rolling_high_15d"
-        ],
-        "unique_families": [
-          "multi_day"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 1.7,
-        "normalized_distance": 0.539683,
-        "consumed": false,
-        "confirmation_tags": [],
-        "selection_reason": "best_valid_candidate"
-      },
-      "resistance_shadow_meta": {
-        "source": "vwap",
-        "role": "cost",
-        "raw_sources": [
-          "vwap"
-        ],
-        "unique_families": [
-          "cost"
-        ],
-        "family_count": 1,
-        "distance_band": "near",
-        "distance": 0.6,
-        "normalized_distance": 0.190476,
-        "consumed": false,
-        "confirmation_tags": [],
-        "selection_reason": "best_valid_candidate"
-      },
-      "engine_status": "completed",
-      "calculation_version": "sr_shadow_v1",
-      "volatility_source": "atr14_sma",
-      "volatility_value": 3.1499999999999995,
-      "sample_count": 14,
-      "estimated_upper_limit": 102.5,
-      "estimated_lower_limit": 83.9,
-      "price_limit_source": "calculated_from_previous_close",
-      "price_limit_verified": false,
-      "special_reference_detector": "unavailable",
-      "evaluation_eligible": true,
-      "fallback_used": false,
-      "pivot_p": 93.4,
-      "risk_tags": [],
-      "merge_distance": 0.1398,
-      "consumed_threshold": 0.30000000000000004,
-      "excluded_candidates_and_reasons": [
-        {
-          "source": "rolling_low_15d",
-          "price": 76.9,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 80.9,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "previous_day_high",
-          "price": 97.2,
-          "reason": "out_of_range",
-          "raw_sources": [
-            "previous_day_high"
-          ]
-        },
-        {
-          "source": "pivot_r1",
-          "price": 97.0,
-          "reason": "out_of_range",
-          "raw_sources": [
-            "pivot_r1"
-          ]
-        },
-        {
-          "source": "previous_day_low",
-          "price": 89.8,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "previous_day_low"
-          ]
-        },
-        {
-          "source": "pivot_s1",
-          "price": 89.6,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_s1"
-          ]
-        }
-      ],
-      "open_structure_bias": "bearish_watch",
-      "open_structure_zh": "偏空觀察",
-      "open_structure_event": "false_breakout",
-      "open_structure_reason": "第一根假突破93.2後收在下方，偏空觀察；量能無同時段可比；先賣後買未核",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
-    },
-    {
-      "code": "1536",
-      "name": "和大",
-      "date": "20261229",
-      "market": "TWSE",
-      "close": 47.25,
-      "open": 47.45,
-      "high": 48.55,
-      "low": 45.45,
-      "prev_close": 46.35,
-      "change_pct": 0.0194,
-      "amplitude": 0.0669,
-      "volume_lots": 25768.17,
-      "turnover_value": 1210038271,
-      "daytrade_rate": 0.6707,
-      "daytrade_shares": 17282000,
-      "daytrade_buy_value": 810999900.0,
-      "daytrade_sell_value": 812404250.0,
-      "close_position": 0.5806,
-      "turnover_rate": 0.092372,
-      "avg_volume_5d_lots": 2760.22,
-      "volume_ratio": 9.336,
-      "quality_score": 84.0,
-      "score_breakdown": {
-        "turnover_rate": 15.0,
-        "rel_volume": 10.0,
-        "close_pos_strong": 7.0,
-        "daytrade_rate": 15.0,
-        "daytrade_amount": 5.0,
-        "inst_sell": 12.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0
-      },
-      "bias_hint": "偏空*",
-      "support_obs": 45.45,
-      "resistance_obs": 48.55,
-      "notes": [
-        "週轉率9.24%",
-        "量比9.34x",
-        "法人賣超11.2%",
-        "長下影",
-        "爆大量(漲)",
-        "分點買超5.9%",
-        "分點賣超16.0%",
-        "法人賣超對沖偏多",
-        "缺口反轉風險"
-      ],
-      "relaxed": false,
-      "shares_outstanding": 278959513.0,
-      "vwap": 46.96,
-      "upper_wick_frac": 0.355,
-      "lower_wick_frac": 0.581,
-      "body_frac": 0.065,
-      "wick_tag": "長下影",
-      "near_limit": "",
-      "inst_net_lots": -2894.37,
-      "inst_net_ratio": -0.112,
-      "inst_foreign_lots": -3082.08,
-      "inst_trust_lots": 0.0,
-      "broker_top5_buy_lots": 1514.0,
-      "broker_top5_buy_ratio": 0.059,
-      "broker_top5_sell_lots": 4126.0,
-      "broker_top5_sell_ratio": 0.16,
-      "broker_top_buy": "永豐金-潮州",
-      "broker_top_sell": "凱基-台北",
-      "broker_daytrade_hint": false,
-      "avg_volume_15d_lots": 1819.34,
-      "volume_ratio_15d": 14.164,
-      "surge_volume": true,
-      "surge_volume_label": "爆大量(漲)",
-      "surge_volume_dir": "up",
-      "daytrade_rate_pct": 67.07,
-      "amplitude_pct": 6.69,
-      "change_pct_display": 1.94,
-      "close_pos_pct": 58.1,
-      "turnover_rate_pct": 9.237,
-      "night_flags": [
-        "缺口反轉風險"
-      ],
-      "support_shadow": 46.35,
-      "resistance_shadow": 48.55,
-      "support_status": "ok",
-      "resistance_status": "ok",
-      "support_shadow_meta": {
-        "source": "rolling_high_15d",
-        "role": "boundary",
-        "raw_sources": [
-          "rolling_high_15d"
-        ],
-        "unique_families": [
-          "multi_day"
-        ],
-        "family_count": 1,
-        "distance_band": "near",
-        "distance": 0.9,
-        "normalized_distance": 0.313823,
-        "consumed": false,
-        "confirmation_tags": [],
-        "selection_reason": "best_valid_candidate"
-      },
-      "resistance_shadow_meta": {
-        "source": "previous_day_high",
-        "role": "boundary",
-        "raw_sources": [
-          "previous_day_high"
-        ],
-        "unique_families": [
-          "prev_day_structure"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 1.3,
-        "normalized_distance": 0.4533,
-        "consumed": false,
-        "confirmation_tags": [],
-        "selection_reason": "best_valid_candidate"
-      },
-      "engine_status": "completed",
-      "calculation_version": "sr_shadow_v1",
-      "volatility_source": "atr14_sma",
-      "volatility_value": 2.8678571428571433,
-      "sample_count": 14,
-      "estimated_upper_limit": 52.0,
-      "estimated_lower_limit": 42.55,
-      "price_limit_source": "calculated_from_previous_close",
-      "price_limit_verified": false,
-      "special_reference_detector": "unavailable",
-      "evaluation_eligible": true,
-      "fallback_used": false,
-      "pivot_p": 47.083333,
-      "risk_tags": [],
-      "merge_distance": 0.07087500000000001,
-      "consumed_threshold": 0.22942857142857148,
-      "excluded_candidates_and_reasons": [
-        {
-          "source": "rolling_low_15d",
-          "price": 31.3,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 35.0,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 38.0,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 41.65,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "previous_day_low",
-          "price": 45.45,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "medium",
-          "consumed": false,
-          "raw_sources": [
-            "previous_day_low"
-          ]
-        },
-        {
-          "source": "pivot_s1",
-          "price": 45.6,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "medium",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_s1"
-          ]
-        },
-        {
-          "source": "vwap",
-          "price": 46.95,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "near",
-          "consumed": false,
-          "raw_sources": [
-            "vwap"
-          ]
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 45.35,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "medium",
-          "consumed": false,
-          "raw_sources": [
-            "unfilled_gap_near_edge"
-          ]
-        },
-        {
-          "source": "pivot_r1",
-          "price": 48.7,
-          "reason": "not_selected",
-          "side": "resistance",
-          "band": "medium",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_r1"
-          ]
-        }
-      ],
-      "open_structure_bias": "neutral_watch",
-      "open_structure_zh": "先觀望",
-      "open_structure_event": "false_breakout",
-      "open_structure_reason": "第一根假突破46.95後收在下方，偏空觀察；距離下一層不足，改先觀望",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": true
-    },
-    {
-      "code": "4977",
-      "name": "眾達-KY",
-      "date": "20261229",
-      "market": "TWSE",
-      "close": 141.5,
-      "open": 135.5,
-      "high": 141.5,
-      "low": 133.5,
-      "prev_close": 129.0,
-      "change_pct": 0.0969,
-      "amplitude": 0.062,
-      "volume_lots": 6046.21,
-      "turnover_value": 831876841,
-      "daytrade_rate": 0.6017,
-      "daytrade_shares": 3638000,
-      "daytrade_buy_value": 497111500.0,
-      "daytrade_sell_value": 499805000.0,
+      "close": 100.5,
+      "open": 94.4,
+      "high": 100.5,
+      "low": 94.4,
+      "prev_close": 91.8,
+      "change_pct": 0.0948,
+      "amplitude": 0.0664,
+      "volume_lots": 20869.79,
+      "turnover_value": 2059482017,
+      "daytrade_rate": 0.64,
+      "daytrade_shares": 13356000,
+      "daytrade_buy_value": 1309704100.0,
+      "daytrade_sell_value": 1321307800.0,
       "close_position": 1.0,
-      "turnover_rate": 0.066449,
-      "avg_volume_5d_lots": 3254.71,
-      "volume_ratio": 1.858,
-      "quality_score": 80.0,
+      "turnover_rate": 0.441652,
+      "avg_volume_5d_lots": 20982.76,
+      "volume_ratio": 0.995,
+      "quality_score": 62.0,
       "score_breakdown": {
         "turnover_rate": 15.0,
-        "rel_volume": 10.0,
         "abs_change": 8.0,
         "close_pos_strong": 7.0,
         "daytrade_rate": 15.0,
         "daytrade_amount": 5.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0
+        "inst_sell": 12.0
       },
       "bias_hint": "中性",
-      "support_obs": 133.5,
-      "resistance_obs": 141.5,
+      "support_obs": 94.4,
+      "resistance_obs": 100.5,
       "notes": [
-        "週轉率6.64%",
-        "量比1.86x",
-        "近漲停",
-        "分點買超17.8%",
-        "分點賣超6.4%",
+        "週轉率44.17%",
+        "法人賣超9.6%",
         "缺口反轉風險"
       ],
       "relaxed": false,
-      "shares_outstanding": 90989841.0,
-      "vwap": 137.59,
+      "shares_outstanding": 47253890.0,
+      "vwap": 98.68,
       "upper_wick_frac": 0.0,
-      "lower_wick_frac": 0.25,
-      "body_frac": 0.75,
+      "lower_wick_frac": 0.0,
+      "body_frac": 1.0,
       "wick_tag": "",
-      "near_limit": "近漲停",
-      "inst_net_lots": -32.72,
-      "inst_net_ratio": -0.005,
-      "inst_foreign_lots": -91.81,
+      "near_limit": "",
+      "inst_net_lots": -2009.87,
+      "inst_net_ratio": -0.096,
+      "inst_foreign_lots": -2062.09,
       "inst_trust_lots": 0.0,
-      "broker_top5_buy_lots": 1075.0,
-      "broker_top5_buy_ratio": 0.178,
-      "broker_top5_sell_lots": 385.0,
-      "broker_top5_sell_ratio": 0.064,
-      "broker_top_buy": "群益金鼎",
-      "broker_top_sell": "台新",
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
       "broker_daytrade_hint": false,
-      "avg_volume_15d_lots": 3025.97,
-      "volume_ratio_15d": 1.998,
+      "avg_volume_15d_lots": 27670.16,
+      "volume_ratio_15d": 0.754,
       "surge_volume": false,
       "surge_volume_label": "n/a",
       "surge_volume_dir": "",
-      "daytrade_rate_pct": 60.17,
-      "amplitude_pct": 6.2,
-      "change_pct_display": 9.69,
+      "daytrade_rate_pct": 64.0,
+      "amplitude_pct": 6.64,
+      "change_pct_display": 9.48,
       "close_pos_pct": 100.0,
-      "turnover_rate_pct": 6.645,
+      "turnover_rate_pct": 44.165,
       "night_flags": [
         "夜盤背離",
         "缺口反轉風險"
       ],
-      "support_shadow": 137.5,
-      "resistance_shadow": 144.0,
-      "support_status": "ok",
-      "resistance_status": "ok",
-      "support_shadow_meta": {
-        "source": "vwap",
-        "role": "cost",
-        "raw_sources": [
-          "vwap"
-        ],
-        "unique_families": [
-          "cost"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 4.0,
-        "normalized_distance": 0.378378,
-        "consumed": false,
-        "confirmation_tags": [
-          "138"
-        ],
-        "selection_reason": "best_valid_candidate"
-      },
-      "resistance_shadow_meta": {
-        "source": "pivot_r1",
-        "role": "derived",
-        "raw_sources": [
-          "pivot_r1"
-        ],
-        "unique_families": [
-          "prev_day_structure"
-        ],
-        "family_count": 1,
-        "distance_band": "near",
-        "distance": 2.5,
-        "normalized_distance": 0.236486,
-        "consumed": false,
-        "confirmation_tags": [
-          "144"
-        ],
-        "selection_reason": "best_valid_candidate"
-      },
-      "engine_status": "completed",
-      "calculation_version": "sr_shadow_v1",
-      "volatility_source": "atr14_sma",
-      "volatility_value": 10.571428571428571,
-      "sample_count": 14,
-      "estimated_upper_limit": 155.5,
-      "estimated_lower_limit": 127.5,
-      "price_limit_source": "calculated_from_previous_close",
-      "price_limit_verified": false,
-      "special_reference_detector": "unavailable",
-      "evaluation_eligible": true,
-      "fallback_used": false,
-      "pivot_p": 138.833333,
-      "risk_tags": [],
-      "merge_distance": 0.5,
-      "consumed_threshold": 1.5,
-      "excluded_candidates_and_reasons": [
-        {
-          "source": "previous_day_high",
-          "price": 141.5,
-          "reason": "equal_reference"
-        },
-        {
-          "source": "rolling_low_15d",
-          "price": 103.0,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "previous_day_low",
-          "price": 133.5,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "previous_day_low",
-            "unfilled_gap_near_edge"
-          ]
-        },
-        {
-          "source": "pivot_s1",
-          "price": 136.0,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "medium",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_s1"
-          ]
-        },
-        {
-          "source": "rolling_high_15d",
-          "price": 142.0,
-          "reason": "consumed",
-          "side": "resistance",
-          "band": "consumed",
-          "consumed": true,
-          "raw_sources": [
-            "rolling_high_15d"
-          ]
-        }
-      ],
-      "open_structure_bias": "neutral_watch",
-      "open_structure_zh": "先觀望",
-      "open_structure_event": "false_breakdown",
-      "open_structure_reason": "第一根假跌破141.5後收在上方，偏多觀察；距離下一層不足，改先觀望",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": true
-    },
-    {
-      "code": "1326",
-      "name": "台化",
-      "date": "20261229",
-      "market": "TWSE",
-      "close": 63.3,
-      "open": 60.8,
-      "high": 64.3,
-      "low": 60.2,
-      "prev_close": 59.6,
-      "change_pct": 0.0621,
-      "amplitude": 0.0688,
-      "volume_lots": 19768.98,
-      "turnover_value": 1241254129,
-      "daytrade_rate": 0.3502,
-      "daytrade_shares": 6923000,
-      "daytrade_buy_value": 432124100.0,
-      "daytrade_sell_value": 435783800.0,
-      "close_position": 0.7561,
-      "turnover_rate": 0.003373,
-      "avg_volume_5d_lots": 12404.95,
-      "volume_ratio": 1.594,
-      "quality_score": 80.0,
-      "score_breakdown": {
-        "rel_volume": 10.0,
-        "abs_change": 8.0,
-        "close_pos_strong": 7.0,
-        "daytrade_rate": 10.0,
-        "daytrade_amount": 5.0,
-        "inst_buy": 12.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0,
-        "broker_daytrade": 8.0
-      },
-      "bias_hint": "中性",
-      "support_obs": 60.2,
-      "resistance_obs": 64.3,
-      "notes": [
-        "量比1.59x",
-        "法人買超20.9%",
-        "分點買超39.1%",
-        "分點賣超6.5%",
-        "隔日沖券商:元大證券",
-        "缺口反轉風險"
-      ],
-      "relaxed": false,
-      "shares_outstanding": 5861186291.0,
-      "vwap": 62.79,
-      "upper_wick_frac": 0.244,
-      "lower_wick_frac": 0.146,
-      "body_frac": 0.61,
-      "wick_tag": "",
-      "near_limit": "",
-      "inst_net_lots": 4128.26,
-      "inst_net_ratio": 0.209,
-      "inst_foreign_lots": 3221.39,
-      "inst_trust_lots": 12.0,
-      "broker_top5_buy_lots": 7740.0,
-      "broker_top5_buy_ratio": 0.391,
-      "broker_top5_sell_lots": 1273.0,
-      "broker_top5_sell_ratio": 0.065,
-      "broker_top_buy": "元大證券",
-      "broker_top_sell": "摩根大通",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 12545.18,
-      "volume_ratio_15d": 1.576,
-      "surge_volume": false,
-      "surge_volume_label": "n/a",
-      "surge_volume_dir": "",
-      "daytrade_rate_pct": 35.02,
-      "amplitude_pct": 6.88,
-      "change_pct_display": 6.21,
-      "close_pos_pct": 75.6,
-      "turnover_rate_pct": 0.337,
-      "night_flags": [
-        "夜盤背離",
-        "缺口反轉風險"
-      ],
-      "support_shadow": 62.8,
-      "resistance_shadow": 64.3,
+      "support_shadow": 98.7,
+      "resistance_shadow": 102.5,
       "support_status": "ok",
       "resistance_status": "ok",
       "support_shadow_meta": {
@@ -1430,195 +982,11 @@
         ],
         "family_count": 1,
         "distance_band": "near",
-        "distance": 0.5,
-        "normalized_distance": 0.159817,
-        "consumed": false,
-        "confirmation_tags": [],
-        "selection_reason": "best_valid_candidate"
-      },
-      "resistance_shadow_meta": {
-        "source": "previous_day_high",
-        "role": "boundary",
-        "raw_sources": [
-          "previous_day_high",
-          "rolling_high_15d"
-        ],
-        "unique_families": [
-          "prev_day_structure",
-          "multi_day"
-        ],
-        "family_count": 2,
-        "distance_band": "near",
-        "distance": 1.0,
-        "normalized_distance": 0.319635,
-        "consumed": false,
-        "confirmation_tags": [],
-        "selection_reason": "best_valid_candidate"
-      },
-      "engine_status": "completed",
-      "calculation_version": "sr_shadow_v1",
-      "volatility_source": "atr14_sma",
-      "volatility_value": 3.12857142857143,
-      "sample_count": 14,
-      "estimated_upper_limit": 69.6,
-      "estimated_lower_limit": 57.0,
-      "price_limit_source": "calculated_from_previous_close",
-      "price_limit_verified": false,
-      "special_reference_detector": "unavailable",
-      "evaluation_eligible": true,
-      "fallback_used": false,
-      "pivot_p": 62.6,
-      "risk_tags": [],
-      "merge_distance": 0.1,
-      "consumed_threshold": 0.30000000000000004,
-      "excluded_candidates_and_reasons": [
-        {
-          "source": "rolling_low_15d",
-          "price": 50.5,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "unfilled_gap_near_edge",
-          "price": 56.6,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "previous_day_low",
-          "price": 60.2,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "previous_day_low"
-          ]
-        },
-        {
-          "source": "pivot_s1",
-          "price": 60.9,
-          "reason": "not_selected",
-          "side": "support",
-          "band": "far",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_s1"
-          ]
-        },
-        {
-          "source": "pivot_r1",
-          "price": 65.0,
-          "reason": "not_selected",
-          "side": "resistance",
-          "band": "medium",
-          "consumed": false,
-          "raw_sources": [
-            "pivot_r1"
-          ]
-        }
-      ],
-      "open_structure_bias": "bullish_watch",
-      "open_structure_zh": "偏多觀察",
-      "open_structure_event": "gap_up_hold",
-      "open_structure_reason": "跳空站上60.2，偏多觀察；量能無同時段可比",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "date": "20261229",
-      "market": "TWSE",
-      "close": 101.5,
-      "open": 98.2,
-      "high": 102.5,
-      "low": 96.8,
-      "prev_close": 96.5,
-      "change_pct": 0.0518,
-      "amplitude": 0.0591,
-      "volume_lots": 48246.25,
-      "turnover_value": 4824309664,
-      "daytrade_rate": 0.5893,
-      "daytrade_shares": 28431000,
-      "daytrade_buy_value": 2832981700.0,
-      "daytrade_sell_value": 2843726000.0,
-      "close_position": 0.8246,
-      "turnover_rate": 0.010221,
-      "avg_volume_5d_lots": 57804.04,
-      "volume_ratio": 0.835,
-      "quality_score": 75.0,
-      "score_breakdown": {
-        "abs_change": 8.0,
-        "close_pos_strong": 7.0,
-        "daytrade_rate": 15.0,
-        "daytrade_amount": 5.0,
-        "inst_buy": 12.0,
-        "broker_buy": 10.0,
-        "broker_sell": 10.0,
-        "broker_daytrade": 8.0
-      },
-      "bias_hint": "中性",
-      "support_obs": 96.8,
-      "resistance_obs": 102.5,
-      "notes": [
-        "法人買超22.9%",
-        "分點買超21.8%",
-        "分點賣超10.7%",
-        "隔日沖券商:元大證券",
-        "缺口反轉風險"
-      ],
-      "relaxed": false,
-      "shares_outstanding": 4720490802.0,
-      "vwap": 99.99,
-      "upper_wick_frac": 0.175,
-      "lower_wick_frac": 0.246,
-      "body_frac": 0.579,
-      "wick_tag": "",
-      "near_limit": "",
-      "inst_net_lots": 11057.1,
-      "inst_net_ratio": 0.229,
-      "inst_foreign_lots": 9708.0,
-      "inst_trust_lots": -1461.92,
-      "broker_top5_buy_lots": 10378.0,
-      "broker_top5_buy_ratio": 0.218,
-      "broker_top5_sell_lots": 5081.0,
-      "broker_top5_sell_ratio": 0.107,
-      "broker_top_buy": "元大證券",
-      "broker_top_sell": "元大-館前",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 69264.18,
-      "volume_ratio_15d": 0.697,
-      "surge_volume": false,
-      "surge_volume_label": "n/a",
-      "surge_volume_dir": "",
-      "daytrade_rate_pct": 58.93,
-      "amplitude_pct": 5.91,
-      "change_pct_display": 5.18,
-      "close_pos_pct": 82.5,
-      "turnover_rate_pct": 1.022,
-      "night_flags": [
-        "夜盤背離",
-        "缺口反轉風險"
-      ],
-      "support_shadow": 96.8,
-      "resistance_shadow": 103.5,
-      "support_status": "ok",
-      "resistance_status": "ok",
-      "support_shadow_meta": {
-        "source": "previous_day_low",
-        "role": "boundary",
-        "raw_sources": [
-          "previous_day_low"
-        ],
-        "unique_families": [
-          "prev_day_structure"
-        ],
-        "family_count": 1,
-        "distance_band": "medium",
-        "distance": 4.7,
-        "normalized_distance": 0.605336,
+        "distance": 1.8,
+        "normalized_distance": 0.198895,
         "consumed": false,
         "confirmation_tags": [
-          "97"
+          "99"
         ],
         "selection_reason": "best_valid_candidate"
       },
@@ -1634,43 +1002,55 @@
         "family_count": 1,
         "distance_band": "near",
         "distance": 2.0,
-        "normalized_distance": 0.25759,
+        "normalized_distance": 0.220994,
         "consumed": false,
         "confirmation_tags": [
-          "104"
+          "102"
         ],
         "selection_reason": "best_valid_candidate"
       },
       "engine_status": "completed",
       "calculation_version": "sr_shadow_v1",
       "volatility_source": "atr14_sma",
-      "volatility_value": 7.764285714285713,
+      "volatility_value": 9.05,
       "sample_count": 14,
-      "estimated_upper_limit": 111.5,
-      "estimated_lower_limit": 91.4,
+      "estimated_upper_limit": 110.5,
+      "estimated_lower_limit": 90.5,
       "price_limit_source": "calculated_from_previous_close",
       "price_limit_verified": false,
       "special_reference_detector": "unavailable",
       "evaluation_eligible": true,
       "fallback_used": false,
-      "pivot_p": 100.266667,
+      "pivot_p": 98.466667,
       "risk_tags": [],
       "merge_distance": 0.5,
       "consumed_threshold": 1.5,
       "excluded_candidates_and_reasons": [
         {
-          "source": "rolling_high_15d",
-          "price": 116.0,
-          "reason": "outside_estimated_limit"
+          "source": "previous_day_high",
+          "price": 100.5,
+          "reason": "equal_reference"
         },
         {
           "source": "rolling_low_15d",
-          "price": 88.8,
+          "price": 72.3,
           "reason": "outside_estimated_limit"
         },
         {
+          "source": "previous_day_low",
+          "price": 94.4,
+          "reason": "not_selected",
+          "side": "support",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "previous_day_low",
+            "unfilled_gap_near_edge"
+          ]
+        },
+        {
           "source": "pivot_s1",
-          "price": 98.0,
+          "price": 96.4,
           "reason": "not_selected",
           "side": "support",
           "band": "medium",
@@ -1680,131 +1060,111 @@
           ]
         },
         {
-          "source": "vwap",
-          "price": 100.0,
-          "reason": "consumed",
-          "side": "support",
-          "band": "consumed",
-          "consumed": true,
-          "raw_sources": [
-            "vwap"
-          ]
-        },
-        {
-          "source": "previous_day_high",
-          "price": 102.5,
-          "reason": "consumed",
+          "source": "rolling_high_15d",
+          "price": 108.0,
+          "reason": "not_selected",
           "side": "resistance",
-          "band": "consumed",
-          "consumed": true,
+          "band": "far",
+          "consumed": false,
           "raw_sources": [
-            "previous_day_high"
+            "rolling_high_15d"
           ]
         }
-      ],
-      "open_structure_bias": "bullish_watch",
-      "open_structure_zh": "偏多觀察",
-      "open_structure_event": "gap_up_hold",
-      "open_structure_reason": "跳空站上96.8，偏多觀察；量能無同時段可比",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
+      ]
     },
     {
-      "code": "2471",
-      "name": "資通",
-      "date": "20261229",
+      "code": "4906",
+      "name": "正文",
+      "date": "20261230",
       "market": "TWSE",
-      "close": 91.8,
-      "open": 84.9,
-      "high": 93.3,
-      "low": 82.4,
-      "prev_close": 84.9,
-      "change_pct": 0.0813,
-      "amplitude": 0.1284,
-      "volume_lots": 22672.18,
-      "turnover_value": 2019847487,
-      "daytrade_rate": 0.8113,
-      "daytrade_shares": 18393000,
-      "daytrade_buy_value": 1632830500.0,
-      "daytrade_sell_value": 1639848400.0,
-      "close_position": 0.8624,
-      "turnover_rate": 0.479795,
-      "avg_volume_5d_lots": 21139.27,
-      "volume_ratio": 1.073,
-      "quality_score": 74.0,
+      "close": 37.5,
+      "open": 36.0,
+      "high": 38.4,
+      "low": 36.0,
+      "prev_close": 35.75,
+      "change_pct": 0.049,
+      "amplitude": 0.0671,
+      "volume_lots": 21206.75,
+      "turnover_value": 797478833,
+      "daytrade_rate": 0.6372,
+      "daytrade_shares": 13514000,
+      "daytrade_buy_value": 507942500.0,
+      "daytrade_sell_value": 508775300.0,
+      "close_position": 0.625,
+      "turnover_rate": 0.046948,
+      "avg_volume_5d_lots": 22018.66,
+      "volume_ratio": 0.963,
+      "quality_score": 55.0,
       "score_breakdown": {
-        "turnover_rate": 15.0,
+        "turnover_rate": 8.0,
         "abs_change": 8.0,
         "close_pos_strong": 7.0,
         "daytrade_rate": 15.0,
         "daytrade_amount": 5.0,
-        "broker_buy": 10.0,
-        "broker_sell": 6.0,
-        "broker_daytrade": 8.0
+        "inst_sell": 12.0
       },
       "bias_hint": "中性",
-      "support_obs": 82.4,
-      "resistance_obs": 93.3,
+      "support_obs": 36.0,
+      "resistance_obs": 38.4,
       "notes": [
-        "週轉率47.98%",
-        "分點買超5.9%",
-        "分點賣超4.3%",
-        "隔日沖券商:元大-竹科",
+        "週轉率4.69%",
+        "法人賣超5.3%",
+        "爆大量(漲)",
         "缺口反轉風險"
       ],
       "relaxed": false,
-      "shares_outstanding": 47253890.0,
-      "vwap": 89.09,
-      "upper_wick_frac": 0.138,
-      "lower_wick_frac": 0.229,
-      "body_frac": 0.633,
+      "shares_outstanding": 451706232.0,
+      "vwap": 37.6,
+      "upper_wick_frac": 0.375,
+      "lower_wick_frac": 0.0,
+      "body_frac": 0.625,
       "wick_tag": "",
       "near_limit": "",
-      "inst_net_lots": 106.57,
-      "inst_net_ratio": 0.005,
-      "inst_foreign_lots": 96.44,
+      "inst_net_lots": -1129.32,
+      "inst_net_ratio": -0.053,
+      "inst_foreign_lots": -1258.71,
       "inst_trust_lots": 0.0,
-      "broker_top5_buy_lots": 1338.0,
-      "broker_top5_buy_ratio": 0.059,
-      "broker_top5_sell_lots": 980.0,
-      "broker_top5_sell_ratio": 0.043,
-      "broker_top_buy": "元大-竹科",
-      "broker_top_sell": "凱基-台北",
-      "broker_daytrade_hint": true,
-      "avg_volume_15d_lots": 29933.55,
-      "volume_ratio_15d": 0.757,
-      "surge_volume": false,
-      "surge_volume_label": "n/a",
-      "surge_volume_dir": "",
-      "daytrade_rate_pct": 81.13,
-      "amplitude_pct": 12.84,
-      "change_pct_display": 8.13,
-      "close_pos_pct": 86.2,
-      "turnover_rate_pct": 47.979,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 9926.94,
+      "volume_ratio_15d": 2.136,
+      "surge_volume": true,
+      "surge_volume_label": "爆大量(漲)",
+      "surge_volume_dir": "up",
+      "daytrade_rate_pct": 63.72,
+      "amplitude_pct": 6.71,
+      "change_pct_display": 4.9,
+      "close_pos_pct": 62.5,
+      "turnover_rate_pct": 4.695,
       "night_flags": [
         "夜盤背離",
         "缺口反轉風險"
       ],
-      "support_shadow": 89.1,
-      "resistance_shadow": 93.3,
+      "support_shadow": 36.0,
+      "resistance_shadow": 38.4,
       "support_status": "ok",
       "resistance_status": "ok",
       "support_shadow_meta": {
-        "source": "vwap",
-        "role": "cost",
+        "source": "previous_day_low",
+        "role": "boundary",
         "raw_sources": [
-          "vwap"
+          "previous_day_low"
         ],
         "unique_families": [
-          "cost"
+          "prev_day_structure"
         ],
         "family_count": 1,
-        "distance_band": "near",
-        "distance": 2.7,
-        "normalized_distance": 0.300955,
+        "distance_band": "medium",
+        "distance": 1.5,
+        "normalized_distance": 0.589888,
         "consumed": false,
         "confirmation_tags": [
-          "89"
+          "36"
         ],
         "selection_reason": "best_valid_candidate"
       },
@@ -1818,9 +1178,9 @@
           "prev_day_structure"
         ],
         "family_count": 1,
-        "distance_band": "near",
-        "distance": 1.5,
-        "normalized_distance": 0.167197,
+        "distance_band": "medium",
+        "distance": 0.9,
+        "normalized_distance": 0.353933,
         "consumed": false,
         "confirmation_tags": [],
         "selection_reason": "best_valid_candidate"
@@ -1828,41 +1188,36 @@
       "engine_status": "completed",
       "calculation_version": "sr_shadow_v1",
       "volatility_source": "atr14_sma",
-      "volatility_value": 8.971428571428573,
+      "volatility_value": 2.542857142857143,
       "sample_count": 14,
-      "estimated_upper_limit": 101.0,
-      "estimated_lower_limit": 82.6,
+      "estimated_upper_limit": 41.25,
+      "estimated_lower_limit": 33.75,
       "price_limit_source": "calculated_from_previous_close",
       "price_limit_verified": false,
       "special_reference_detector": "unavailable",
       "evaluation_eligible": true,
       "fallback_used": false,
-      "pivot_p": 89.166667,
+      "pivot_p": 37.3,
       "risk_tags": [],
-      "merge_distance": 0.1377,
-      "consumed_threshold": 0.7177142857142859,
+      "merge_distance": 0.05625,
+      "consumed_threshold": 0.20342857142857146,
       "excluded_candidates_and_reasons": [
         {
-          "source": "previous_day_low",
-          "price": 82.4,
-          "reason": "outside_estimated_limit"
-        },
-        {
-          "source": "rolling_high_15d",
-          "price": 108.0,
-          "reason": "outside_estimated_limit"
-        },
-        {
           "source": "rolling_low_15d",
-          "price": 72.3,
+          "price": 28.35,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "unfilled_gap_near_edge",
+          "price": 31.9,
           "reason": "outside_estimated_limit"
         },
         {
           "source": "pivot_s1",
-          "price": 85.0,
+          "price": 36.2,
           "reason": "not_selected",
           "side": "support",
-          "band": "far",
+          "band": "medium",
           "consumed": false,
           "raw_sources": [
             "pivot_s1"
@@ -1870,7 +1225,7 @@
         },
         {
           "source": "pivot_r1",
-          "price": 95.9,
+          "price": 38.6,
           "reason": "not_selected",
           "side": "resistance",
           "band": "medium",
@@ -1878,93 +1233,273 @@
           "raw_sources": [
             "pivot_r1"
           ]
+        },
+        {
+          "source": "vwap",
+          "price": 37.6,
+          "reason": "consumed",
+          "side": "resistance",
+          "band": "consumed",
+          "consumed": true,
+          "raw_sources": [
+            "vwap"
+          ]
+        },
+        {
+          "source": "rolling_high_15d",
+          "price": 39.7,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "far",
+          "consumed": false,
+          "raw_sources": [
+            "rolling_high_15d"
+          ]
         }
-      ],
-      "open_structure_bias": "bullish_watch",
-      "open_structure_zh": "偏多觀察",
-      "open_structure_event": "gap_up_hold",
-      "open_structure_reason": "跳空站上93.3，偏多觀察；量能無同時段可比",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": false
+      ]
     },
     {
-      "code": "2374",
-      "name": "佳能",
-      "date": "20261229",
+      "code": "3022",
+      "name": "威強電",
+      "date": "20261230",
       "market": "TWSE",
-      "close": 64.3,
-      "open": 64.1,
-      "high": 66.1,
-      "low": 62.5,
-      "prev_close": 63.8,
-      "change_pct": 0.0078,
-      "amplitude": 0.0564,
-      "volume_lots": 37247.18,
-      "turnover_value": 2392262360,
-      "daytrade_rate": 0.7389,
-      "daytrade_shares": 27523000,
-      "daytrade_buy_value": 1767600300.0,
-      "daytrade_sell_value": 1767461000.0,
-      "close_position": 0.5,
-      "turnover_rate": 0.110211,
-      "avg_volume_5d_lots": 23590.6,
-      "volume_ratio": 1.579,
-      "quality_score": 70.0,
+      "close": 101.0,
+      "open": 105.0,
+      "high": 108.5,
+      "low": 99.8,
+      "prev_close": 102.5,
+      "change_pct": -0.0146,
+      "amplitude": 0.0849,
+      "volume_lots": 11438.03,
+      "turnover_value": 1183755535,
+      "daytrade_rate": 0.6554,
+      "daytrade_shares": 7496000,
+      "daytrade_buy_value": 774899600.0,
+      "daytrade_sell_value": 775861500.0,
+      "close_position": 0.1379,
+      "turnover_rate": 0.064769,
+      "avg_volume_5d_lots": 4551.88,
+      "volume_ratio": 2.513,
+      "quality_score": 52.0,
       "score_breakdown": {
         "turnover_rate": 15.0,
         "rel_volume": 10.0,
-        "close_pos_strong": 7.0,
+        "close_pos_weak": 7.0,
         "daytrade_rate": 15.0,
-        "daytrade_amount": 5.0,
-        "inst_sell": 8.0,
-        "broker_sell": 10.0
+        "daytrade_amount": 5.0
+      },
+      "bias_hint": "偏空",
+      "support_obs": 99.8,
+      "resistance_obs": 108.5,
+      "notes": [
+        "週轉率6.48%",
+        "量比2.51x",
+        "爆大量(跌)"
+      ],
+      "relaxed": false,
+      "shares_outstanding": 176597790.0,
+      "vwap": 103.49,
+      "upper_wick_frac": 0.402,
+      "lower_wick_frac": 0.138,
+      "body_frac": 0.46,
+      "wick_tag": "",
+      "near_limit": "",
+      "inst_net_lots": 175.85,
+      "inst_net_ratio": 0.015,
+      "inst_foreign_lots": 228.34,
+      "inst_trust_lots": -26.45,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 4124.78,
+      "volume_ratio_15d": 2.773,
+      "surge_volume": true,
+      "surge_volume_label": "爆大量(跌)",
+      "surge_volume_dir": "down",
+      "daytrade_rate_pct": 65.54,
+      "amplitude_pct": 8.49,
+      "change_pct_display": -1.46,
+      "close_pos_pct": 13.8,
+      "turnover_rate_pct": 6.477,
+      "night_flags": [],
+      "support_shadow": 97.7,
+      "resistance_shadow": 103.0,
+      "support_status": "ok",
+      "resistance_status": "ok",
+      "support_shadow_meta": {
+        "source": "pivot_s1",
+        "role": "derived",
+        "raw_sources": [
+          "pivot_s1"
+        ],
+        "unique_families": [
+          "prev_day_structure"
+        ],
+        "family_count": 1,
+        "distance_band": "medium",
+        "distance": 3.3,
+        "normalized_distance": 0.571782,
+        "consumed": false,
+        "confirmation_tags": [
+          "98"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
+        "source": "rolling_high_15d",
+        "role": "boundary",
+        "raw_sources": [
+          "rolling_high_15d",
+          "vwap"
+        ],
+        "unique_families": [
+          "multi_day",
+          "cost"
+        ],
+        "family_count": 2,
+        "distance_band": "near",
+        "distance": 2.0,
+        "normalized_distance": 0.346535,
+        "consumed": false,
+        "confirmation_tags": [
+          "103"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "engine_status": "completed",
+      "calculation_version": "sr_shadow_v1",
+      "volatility_source": "atr14_sma",
+      "volatility_value": 5.771428571428571,
+      "sample_count": 14,
+      "estimated_upper_limit": 111.0,
+      "estimated_lower_limit": 90.9,
+      "price_limit_source": "calculated_from_previous_close",
+      "price_limit_verified": false,
+      "special_reference_detector": "unavailable",
+      "evaluation_eligible": true,
+      "fallback_used": false,
+      "pivot_p": 103.1,
+      "risk_tags": [],
+      "merge_distance": 0.5,
+      "consumed_threshold": 1.5,
+      "excluded_candidates_and_reasons": [
+        {
+          "source": "rolling_low_15d",
+          "price": 73.2,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "unfilled_gap_near_edge",
+          "price": 89.0,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "previous_day_high",
+          "price": 108.5,
+          "reason": "out_of_range",
+          "raw_sources": [
+            "previous_day_high"
+          ]
+        },
+        {
+          "source": "previous_day_low",
+          "price": 99.8,
+          "reason": "consumed",
+          "side": "support",
+          "band": "consumed",
+          "consumed": true,
+          "raw_sources": [
+            "previous_day_low"
+          ]
+        },
+        {
+          "source": "pivot_r1",
+          "price": 106.5,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "far",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_r1"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2468",
+      "name": "華經",
+      "date": "20261230",
+      "market": "TWSE",
+      "close": 65.0,
+      "open": 63.0,
+      "high": 67.1,
+      "low": 63.0,
+      "prev_close": 61.3,
+      "change_pct": 0.0604,
+      "amplitude": 0.0669,
+      "volume_lots": 26402.21,
+      "turnover_value": 1722888217,
+      "daytrade_rate": 0.8391,
+      "daytrade_shares": 22153000,
+      "daytrade_buy_value": 1444270000.0,
+      "daytrade_sell_value": 1446933400.0,
+      "close_position": 0.4878,
+      "turnover_rate": 0.377383,
+      "avg_volume_5d_lots": 23655.54,
+      "volume_ratio": 1.116,
+      "quality_score": 50.0,
+      "score_breakdown": {
+        "turnover_rate": 15.0,
+        "abs_change": 8.0,
+        "close_pos_weak": 7.0,
+        "daytrade_rate": 15.0,
+        "daytrade_amount": 5.0
       },
       "bias_hint": "偏空*",
-      "support_obs": 62.5,
-      "resistance_obs": 66.1,
+      "support_obs": 63.0,
+      "resistance_obs": 67.1,
       "notes": [
-        "週轉率11.02%",
-        "量比1.58x",
-        "法人賣超3.3%",
-        "長上影",
-        "分點賣超6.6%",
-        "法人賣超對沖偏多",
+        "週轉率37.74%",
         "缺口反轉風險"
       ],
       "relaxed": false,
-      "shares_outstanding": 337963133.0,
-      "vwap": 64.23,
-      "upper_wick_frac": 0.5,
-      "lower_wick_frac": 0.444,
-      "body_frac": 0.056,
-      "wick_tag": "長上影",
+      "shares_outstanding": 69961249.0,
+      "vwap": 65.26,
+      "upper_wick_frac": 0.512,
+      "lower_wick_frac": 0.0,
+      "body_frac": 0.488,
+      "wick_tag": "",
       "near_limit": "",
-      "inst_net_lots": -1247.34,
-      "inst_net_ratio": -0.033,
-      "inst_foreign_lots": -1246.88,
-      "inst_trust_lots": 1.0,
-      "broker_top5_buy_lots": 637.0,
-      "broker_top5_buy_ratio": 0.017,
-      "broker_top5_sell_lots": 2438.0,
-      "broker_top5_sell_ratio": 0.066,
-      "broker_top_buy": "國票-長城",
-      "broker_top_sell": "台新",
+      "inst_net_lots": -29.36,
+      "inst_net_ratio": -0.001,
+      "inst_foreign_lots": -29.41,
+      "inst_trust_lots": 0.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
       "broker_daytrade_hint": false,
-      "avg_volume_15d_lots": 19649.35,
-      "volume_ratio_15d": 1.896,
+      "avg_volume_15d_lots": 41782.11,
+      "volume_ratio_15d": 0.632,
       "surge_volume": false,
       "surge_volume_label": "n/a",
       "surge_volume_dir": "",
-      "daytrade_rate_pct": 73.89,
-      "amplitude_pct": 5.64,
-      "change_pct_display": 0.78,
-      "close_pos_pct": 50.0,
-      "turnover_rate_pct": 11.021,
+      "daytrade_rate_pct": 83.91,
+      "amplitude_pct": 6.69,
+      "change_pct_display": 6.04,
+      "close_pos_pct": 48.8,
+      "turnover_rate_pct": 37.738,
       "night_flags": [
         "缺口反轉風險"
       ],
-      "support_shadow": 62.5,
-      "resistance_shadow": 65.0,
+      "support_shadow": 63.0,
+      "resistance_shadow": 67.1,
       "support_status": "ok",
       "resistance_status": "ok",
       "support_shadow_meta": {
@@ -1978,106 +1513,419 @@
           "prev_day_structure"
         ],
         "family_count": 1,
-        "distance_band": "medium",
-        "distance": 1.8,
-        "normalized_distance": 0.371681,
+        "distance_band": "near",
+        "distance": 2.0,
+        "normalized_distance": 0.32445,
         "consumed": false,
-        "confirmation_tags": [],
+        "confirmation_tags": [
+          "63"
+        ],
         "selection_reason": "best_valid_candidate"
       },
       "resistance_shadow_meta": {
-        "source": "rolling_high_15d",
+        "source": "previous_day_high",
         "role": "boundary",
         "raw_sources": [
-          "rolling_high_15d"
+          "previous_day_high",
+          "pivot_r1"
         ],
         "unique_families": [
-          "multi_day"
+          "prev_day_structure"
         ],
         "family_count": 1,
         "distance_band": "near",
-        "distance": 0.7,
-        "normalized_distance": 0.144543,
+        "distance": 2.1,
+        "normalized_distance": 0.340672,
         "consumed": false,
         "confirmation_tags": [
-          "65"
+          "67"
         ],
         "selection_reason": "best_valid_candidate"
       },
       "engine_status": "completed",
       "calculation_version": "sr_shadow_v1",
       "volatility_source": "atr14_sma",
-      "volatility_value": 4.842857142857142,
+      "volatility_value": 6.164285714285714,
       "sample_count": 14,
-      "estimated_upper_limit": 70.7,
-      "estimated_lower_limit": 57.9,
+      "estimated_upper_limit": 71.5,
+      "estimated_lower_limit": 58.5,
       "price_limit_source": "calculated_from_previous_close",
       "price_limit_verified": false,
       "special_reference_detector": "unavailable",
       "evaluation_eligible": true,
       "fallback_used": false,
-      "pivot_p": 64.3,
+      "pivot_p": 65.033333,
       "risk_tags": [],
       "merge_distance": 0.1,
-      "consumed_threshold": 0.38742857142857134,
+      "consumed_threshold": 0.4931428571428571,
       "excluded_candidates_and_reasons": [
         {
-          "source": "rolling_low_15d",
-          "price": 43.45,
+          "source": "rolling_high_15d",
+          "price": 80.3,
           "reason": "outside_estimated_limit"
         },
         {
-          "source": "unfilled_gap_near_edge",
-          "price": 48.35,
+          "source": "rolling_low_15d",
+          "price": 57.2,
           "reason": "outside_estimated_limit"
         },
         {
           "source": "vwap",
-          "price": 64.2,
+          "price": 65.3,
           "reason": "consumed",
-          "side": "support",
+          "side": "resistance",
           "band": "consumed",
           "consumed": true,
           "raw_sources": [
             "vwap"
           ]
+        }
+      ]
+    },
+    {
+      "code": "6166",
+      "name": "凌華",
+      "date": "20261230",
+      "market": "TWSE",
+      "close": 137.5,
+      "open": 138.0,
+      "high": 143.5,
+      "low": 135.0,
+      "prev_close": 140.5,
+      "change_pct": -0.0214,
+      "amplitude": 0.0605,
+      "volume_lots": 7091.56,
+      "turnover_value": 979573156,
+      "daytrade_rate": 0.5958,
+      "daytrade_shares": 4225000,
+      "daytrade_buy_value": 583121000.0,
+      "daytrade_sell_value": 582923500.0,
+      "close_position": 0.2941,
+      "turnover_rate": 0.032511,
+      "avg_volume_5d_lots": 6899.14,
+      "volume_ratio": 1.028,
+      "quality_score": 47.0,
+      "score_breakdown": {
+        "turnover_rate": 8.0,
+        "close_pos_weak": 7.0,
+        "daytrade_rate": 15.0,
+        "daytrade_amount": 5.0,
+        "inst_buy": 12.0
+      },
+      "bias_hint": "偏空",
+      "support_obs": 135.0,
+      "resistance_obs": 143.5,
+      "notes": [
+        "週轉率3.25%",
+        "法人買超5.6%",
+        "長上影"
+      ],
+      "relaxed": false,
+      "shares_outstanding": 218131257.0,
+      "vwap": 138.13,
+      "upper_wick_frac": 0.647,
+      "lower_wick_frac": 0.294,
+      "body_frac": 0.059,
+      "wick_tag": "長上影",
+      "near_limit": "",
+      "inst_net_lots": 398.88,
+      "inst_net_ratio": 0.056,
+      "inst_foreign_lots": 366.8,
+      "inst_trust_lots": 0.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 5450.37,
+      "volume_ratio_15d": 1.301,
+      "surge_volume": false,
+      "surge_volume_label": "n/a",
+      "surge_volume_dir": "",
+      "daytrade_rate_pct": 59.58,
+      "amplitude_pct": 6.05,
+      "change_pct_display": -2.14,
+      "close_pos_pct": 29.4,
+      "turnover_rate_pct": 3.251,
+      "night_flags": [],
+      "support_shadow": 135.0,
+      "resistance_shadow": 143.5,
+      "support_status": "ok",
+      "resistance_status": "ok",
+      "support_shadow_meta": {
+        "source": "previous_day_low",
+        "role": "boundary",
+        "raw_sources": [
+          "previous_day_low"
+        ],
+        "unique_families": [
+          "prev_day_structure"
+        ],
+        "family_count": 1,
+        "distance_band": "near",
+        "distance": 2.5,
+        "normalized_distance": 0.255848,
+        "consumed": false,
+        "confirmation_tags": [
+          "135"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
+        "source": "previous_day_high",
+        "role": "boundary",
+        "raw_sources": [
+          "previous_day_high",
+          "rolling_high_15d",
+          "pivot_r1"
+        ],
+        "unique_families": [
+          "prev_day_structure",
+          "multi_day"
+        ],
+        "family_count": 2,
+        "distance_band": "medium",
+        "distance": 6.0,
+        "normalized_distance": 0.614035,
+        "consumed": false,
+        "confirmation_tags": [
+          "144"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "engine_status": "completed",
+      "calculation_version": "sr_shadow_v1",
+      "volatility_source": "atr14_sma",
+      "volatility_value": 9.771428571428572,
+      "sample_count": 14,
+      "estimated_upper_limit": 151.5,
+      "estimated_lower_limit": 124.0,
+      "price_limit_source": "calculated_from_previous_close",
+      "price_limit_verified": false,
+      "special_reference_detector": "unavailable",
+      "evaluation_eligible": true,
+      "fallback_used": false,
+      "pivot_p": 138.666667,
+      "risk_tags": [],
+      "merge_distance": 0.5,
+      "consumed_threshold": 1.5,
+      "excluded_candidates_and_reasons": [
+        {
+          "source": "rolling_low_15d",
+          "price": 91.5,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "unfilled_gap_near_edge",
+          "price": 107.5,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "unfilled_gap_near_edge",
+          "price": 121.5,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "pivot_s1",
+          "price": 134.0,
+          "reason": "not_selected",
+          "side": "support",
+          "band": "medium",
+          "consumed": false,
+          "raw_sources": [
+            "pivot_s1"
+          ]
+        },
+        {
+          "source": "vwap",
+          "price": 138.0,
+          "reason": "consumed",
+          "side": "resistance",
+          "band": "consumed",
+          "consumed": true,
+          "raw_sources": [
+            "vwap"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "date": "20261230",
+      "market": "TWSE",
+      "close": 116.0,
+      "open": 120.0,
+      "high": 124.5,
+      "low": 116.0,
+      "prev_close": 120.5,
+      "change_pct": -0.0373,
+      "amplitude": 0.0705,
+      "volume_lots": 9110.15,
+      "turnover_value": 1086515229,
+      "daytrade_rate": 0.4909,
+      "daytrade_shares": 4472000,
+      "daytrade_buy_value": 537713000.0,
+      "daytrade_sell_value": 529727000.0,
+      "close_position": 0.0,
+      "turnover_rate": 0.020137,
+      "avg_volume_5d_lots": 24805.06,
+      "volume_ratio": 0.367,
+      "quality_score": 47.0,
+      "score_breakdown": {
+        "abs_change": 8.0,
+        "close_pos_weak": 7.0,
+        "daytrade_rate": 15.0,
+        "daytrade_amount": 5.0,
+        "inst_sell": 12.0
+      },
+      "bias_hint": "偏空",
+      "support_obs": 116.0,
+      "resistance_obs": 124.5,
+      "notes": [
+        "法人賣超9.9%",
+        "當沖註記:Y"
+      ],
+      "relaxed": false,
+      "shares_outstanding": 452397767.0,
+      "vwap": 119.26,
+      "upper_wick_frac": 0.529,
+      "lower_wick_frac": 0.0,
+      "body_frac": 0.471,
+      "wick_tag": "",
+      "near_limit": "",
+      "inst_net_lots": -902.91,
+      "inst_net_ratio": -0.099,
+      "inst_foreign_lots": -361.54,
+      "inst_trust_lots": -33.0,
+      "broker_top5_buy_lots": null,
+      "broker_top5_buy_ratio": null,
+      "broker_top5_sell_lots": null,
+      "broker_top5_sell_ratio": null,
+      "broker_top_buy": "",
+      "broker_top_sell": "",
+      "broker_daytrade_hint": false,
+      "avg_volume_15d_lots": 13852.7,
+      "volume_ratio_15d": 0.658,
+      "surge_volume": false,
+      "surge_volume_label": "n/a",
+      "surge_volume_dir": "",
+      "daytrade_rate_pct": 49.09,
+      "amplitude_pct": 7.05,
+      "change_pct_display": -3.73,
+      "close_pos_pct": 0.0,
+      "turnover_rate_pct": 2.014,
+      "night_flags": [],
+      "support_shadow": 113.0,
+      "resistance_shadow": 119.5,
+      "support_status": "ok",
+      "resistance_status": "ok",
+      "support_shadow_meta": {
+        "source": "pivot_s1",
+        "role": "derived",
+        "raw_sources": [
+          "pivot_s1"
+        ],
+        "unique_families": [
+          "prev_day_structure"
+        ],
+        "family_count": 1,
+        "distance_band": "near",
+        "distance": 3.0,
+        "normalized_distance": 0.308824,
+        "consumed": false,
+        "confirmation_tags": [
+          "113"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "resistance_shadow_meta": {
+        "source": "vwap",
+        "role": "cost",
+        "raw_sources": [
+          "vwap"
+        ],
+        "unique_families": [
+          "cost"
+        ],
+        "family_count": 1,
+        "distance_band": "medium",
+        "distance": 3.5,
+        "normalized_distance": 0.360294,
+        "consumed": false,
+        "confirmation_tags": [
+          "120"
+        ],
+        "selection_reason": "best_valid_candidate"
+      },
+      "engine_status": "completed",
+      "calculation_version": "sr_shadow_v1",
+      "volatility_source": "atr14_sma",
+      "volatility_value": 9.714285714285714,
+      "sample_count": 14,
+      "estimated_upper_limit": 127.5,
+      "estimated_lower_limit": 104.5,
+      "price_limit_source": "calculated_from_previous_close",
+      "price_limit_verified": false,
+      "special_reference_detector": "unavailable",
+      "evaluation_eligible": true,
+      "fallback_used": false,
+      "pivot_p": 118.833333,
+      "risk_tags": [],
+      "merge_distance": 0.5,
+      "consumed_threshold": 1.5,
+      "excluded_candidates_and_reasons": [
+        {
+          "source": "previous_day_low",
+          "price": 116.0,
+          "reason": "equal_reference"
+        },
+        {
+          "source": "rolling_high_15d",
+          "price": 130.0,
+          "reason": "outside_estimated_limit"
+        },
+        {
+          "source": "rolling_low_15d",
+          "price": 86.5,
+          "reason": "outside_estimated_limit"
         },
         {
           "source": "previous_day_high",
-          "price": 66.1,
+          "price": 124.5,
+          "reason": "not_selected",
+          "side": "resistance",
+          "band": "far",
+          "consumed": false,
+          "raw_sources": [
+            "previous_day_high"
+          ]
+        },
+        {
+          "source": "pivot_r1",
+          "price": 121.5,
           "reason": "not_selected",
           "side": "resistance",
           "band": "medium",
           "consumed": false,
           "raw_sources": [
-            "previous_day_high",
             "pivot_r1"
           ]
         }
-      ],
-      "open_structure_bias": "neutral_watch",
-      "open_structure_zh": "先觀望",
-      "open_structure_event": "gap_up_hold",
-      "open_structure_reason": "跳空站上62.5，偏多觀察；距離下一層不足，改先觀望",
-      "open_structure_confidence": "low",
-      "open_structure_space_insufficient": true
+      ]
     }
   ],
-  "report_text": "[FINANCE]\n**每日當沖觀察報告（07:30）** · 資料日 `D=20261229`\n產出時間：2026-12-30 07:31:37\n\n### 1. 大盤／夜盤情境\n- 來源：台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）\n- 參考價：38,726｜昨收：39,079｜漲跌：**-370**（-0.95%）\n- 區間：開 39,079／高 39,303／低 38,613\n- 情境標籤：**高波動警戒（大跌）**\n- 操作建議：|Δ|=370≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。\n- 🚨 **|夜盤|≥300**：置頂高波動警戒，降低強進場語氣\n\n### 2. 選股規則（v1 硬性）\n- 價 10.0–150.0｜量≥6000 張｜額≥5 億｜當沖≥25%｜振幅≥5%（前收）\n- 排除：注意股 12／處置 1\n- 觀察池檔數：10（top 輸出）\n\n### 3. 觀察池（含點位）\n| 代號 | 名稱 | 收盤 | 漲跌% | 爆大量 | 均價 | K棒 | 法人 | 分點 | 綜評分 | 偏向 | S | R | 註 |\n|---|---|---:|---:|---|---:|---|---:|---|---:|---|---:|---:|---|\n| 3022 | 威強電 | 102.50 | 8.70 | 爆大量(漲) | 100.19 | - | +13.7% | B19/S6 | 93 | 中性 | 95.00 | 103.00 | 夜盤背離、缺口反轉風險 |\n| 3704 | 合勤控 | 56.00 | 6.67 | n/a | 54.99 | - | +4.2% | B12/S7 | 86 | 中性 | 51.70 | 57.70 | 夜盤背離、缺口反轉風險 |\n| 3016 | 嘉晶 | 78.40 | 9.96 | 爆大量(漲) | 77.40 | 近漲停 | -11.8% | B13/S16 | 85 | 偏空* | 73.00 | 78.40 | 夜盤背離、缺口反轉風險、近漲停 |\n| 4938 | 和碩 | 93.20 | 4.48 | 爆大量(漲) | 93.75 | 長上影 | +19.6% | B38/S18 | 85 | 中性 | 89.80 | 97.20 | 缺口反轉風險、長上影 |\n| 1536 | 和大 | 47.25 | 1.94 | 爆大量(漲) | 46.96 | 長下影 | -11.2% | B6/S16 | 84 | 偏空* | 45.45 | 48.55 | 缺口反轉風險、長下影 |\n| 4977 | 眾達-KY | 141.50 | 9.69 | n/a | 137.59 | 近漲停 | -0.5% | B18/S6 | 80 | 中性 | 133.50 | 141.50 | 夜盤背離、缺口反轉風險、近漲停 |\n| 1326 | 台化 | 63.30 | 6.21 | n/a | 62.79 | - | +20.9% | B39/S6 | 80 | 中性 | 60.20 | 64.30 | 夜盤背離、缺口反轉風險 |\n| 2344 | 華邦電 | 101.50 | 5.18 | n/a | 99.99 | - | +22.9% | B22/S11 | 75 | 中性 | 96.80 | 102.50 | 夜盤背離、缺口反轉風險 |\n| 2471 | 資通 | 91.80 | 8.13 | n/a | 89.09 | - | +0.5% | B6/S4 | 74 | 中性 | 82.40 | 93.30 | 夜盤背離、缺口反轉風險 |\n| 2374 | 佳能 | 64.30 | 0.78 | n/a | 64.23 | 長上影 | -3.3% | B2/S7 | 70 | 偏空* | 62.50 | 66.10 | 缺口反轉風險、長上影 |\n\n**點位口徑**：壓力＝昨高、支撐＝昨低；均價＝成交額÷成交股數，可當箱內中軸。\n**爆大量**＝當日量 ≥ 近 15 交易日均量 × 2；否則 n/a。漲紅跌綠。\n**法人**＝三大法人淨買佔成交%；**分點**＝前5買超／賣超佔比。偏向 `*`＝夜盤微調。\n\n### 4. 操作紀律\n- 只做觀察池，不保證方向；開盤 15 分鐘量能不足則降倉。\n- 當沖嚴設停損；高當沖率＋高振幅常為隔日沖雜訊。\n- 本報告不構成投資建議。\n\n_engine: twse_screener v1 + daytrade_report_0730 · deliver ready_",
+  "report_text": "[FINANCE]\n**每日當沖觀察報告（07:30）** · 資料日 `D=20261230`\n產出時間：2026-12-31 07:33:02\n\n### 1. 大盤／夜盤情境\n- 來源：台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）\n- 參考價：38,472｜昨收：39,190｜漲跌：**-720**（-1.84%）\n- 區間：開 39,178／高 39,358／低 38,215\n- 情境標籤：**高波動警戒（大跌）**\n- 操作建議：|Δ|=720≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。\n- 🚨 **|夜盤|≥300**：置頂高波動警戒，降低強進場語氣\n\n### 2. 選股規則（v1 硬性）\n- 價 10.0–150.0｜量≥6000 張｜額≥5 億｜當沖≥25%｜振幅≥5%（前收）\n- 排除：注意股 7／處置 5\n- 觀察池檔數：10（top 輸出）\n\n### 3. 觀察池（含點位）\n| 代號 | 名稱 | 收盤 | 漲跌% | 爆大量 | 均價 | K棒 | 法人 | 分點 | 綜評分 | 偏向 | S | R | 註 |\n|---|---|---:|---:|---|---:|---|---:|---|---:|---|---:|---:|---|\n| 3704 | 合勤控 | 58.80 | 5.00 | 爆大量(漲) | 59.26 | 長上影 | -5.1% | - | 72 | 偏空* | 56.70 | 61.60 | 缺口反轉風險、長上影 |\n| 3605 | 宏致 | 97.30 | -3.18 | n/a | 98.94 | - | -8.3% | - | 72 | 偏空 | 94.70 | 104.00 | - |\n| 4977 | 眾達-KY | 139.00 | -1.77 | 爆大量(跌) | 141.68 | 長上影 | -7.8% | - | 64 | 偏空 | 137.00 | 148.00 | 長上影 |\n| 3016 | 嘉晶 | 77.70 | -0.89 | 爆大量(跌) | 78.42 | 長上影 | -6.2% | - | 64 | 偏空 | 76.10 | 81.80 | 長上影 |\n| 2471 | 資通 | 100.50 | 9.48 | n/a | 98.68 | - | -9.6% | - | 62 | 中性 | 94.40 | 100.50 | 夜盤背離、缺口反轉風險 |\n| 4906 | 正文 | 37.50 | 4.90 | 爆大量(漲) | 37.60 | - | -5.3% | - | 55 | 中性 | 36.00 | 38.40 | 夜盤背離、缺口反轉風險 |\n| 3022 | 威強電 | 101.00 | -1.46 | 爆大量(跌) | 103.49 | - | +1.5% | - | 52 | 偏空 | 99.80 | 108.50 | - |\n| 2468 | 華經 | 65.00 | 6.04 | n/a | 65.26 | - | -0.1% | - | 50 | 偏空* | 63.00 | 67.10 | 缺口反轉風險 |\n| 6166 | 凌華 | 137.50 | -2.14 | n/a | 138.13 | 長上影 | +5.6% | - | 47 | 偏空 | 135.00 | 143.50 | 長上影 |\n| 4919 | 新唐 | 116.00 | -3.73 | n/a | 119.26 | - | -9.9% | - | 47 | 偏空 | 116.00 | 124.50 | - |\n\n**點位口徑**：壓力＝昨高、支撐＝昨低；均價＝成交額÷成交股數，可當箱內中軸。\n**爆大量**＝當日量 ≥ 近 15 交易日均量 × 2；否則 n/a。漲紅跌綠。\n**法人**＝三大法人淨買佔成交%；**分點**＝前5買超／賣超佔比。偏向 `*`＝夜盤微調。\n\n### 4. 操作紀律\n- 只做觀察池，不保證方向；開盤 15 分鐘量能不足則降倉。\n- 當沖嚴設停損；高當沖率＋高振幅常為隔日沖雜訊。\n- 本報告不構成投資建議。\n\n_engine: twse_screener v1 + daytrade_report_0730 · deliver ready_",
   "shadow_sr": {
     "calculation_version": "sr_shadow_v1",
     "special_reference_detector": "unavailable",
     "note": "support_obs/resistance_obs 仍為昨低／昨高；影子點位見 support_shadow／resistance_shadow"
   },
-  "open_structure": {
-    "label": "開盤結構偏向",
-    "calculation_version": "open_structure_0905_v1",
-    "session_date": "20261230",
-    "note": "開盤結構偏向；非正式進場單。support_obs／resistance_obs／vwap／綜評分未改"
-  },
   "tracker": {
-    "id": "20261229",
-    "updated_at": "2026-12-30T09:05:23",
+    "id": "20261230",
+    "updated_at": "2026-12-31T07:33:02",
     "source": "daytrade_report_0730"
   }
 }
