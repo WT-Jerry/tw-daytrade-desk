@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:05:22+08:00",
+  "updated_at": "2026-12-31T14:50:35+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
@@ -7,7 +7,7 @@
   "entries": [
     {
       "date": "20261230",
-      "generated_at": "2026-12-31T07:33:02",
+      "generated_at": "2026-12-31 14:50:35 +0800",
       "gate_tag": "高波動警戒（大跌）",
       "gate_advice": "|Δ|=720≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
       "index_change": -720.0,
@@ -16,11 +16,11 @@
       "count": 10,
       "relaxed": false,
       "top_codes": [
+        "2468 華經",
         "3704 合勤控",
         "3605 宏致",
-        "4977 眾達-KY",
-        "3016 嘉晶",
-        "2471 資通"
+        "2471 資通",
+        "3022 威強電"
       ],
       "file": "data/reports/20261230.json"
     },

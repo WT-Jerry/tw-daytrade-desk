@@ -17,6 +17,12 @@
     return `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`;
   }
 
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, (c) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    }[c]));
+  }
+
   function num(x, d = 2) {
     if (x === null || x === undefined || x === "") return "—";
     const n = Number(x);
@@ -251,6 +257,12 @@
         if (Number.isNaN(n)) return NaN;
         return Math.max(0, Math.min(100, n));
       })(),
+      bonus: r.score_bonus != null && r.score_bonus !== "" ? num(r.score_bonus, 1) : "—",
+      bonusN: r.score_bonus != null ? Number(r.score_bonus) : NaN,
+      pen: r.score_penalty != null && r.score_penalty !== "" ? num(r.score_penalty, 0) : "—",
+      penN: r.score_penalty != null ? Number(r.score_penalty) : NaN,
+      risk: Array.isArray(r.risk_tags) && r.risk_tags.length ? r.risk_tags.join("、") : "—",
+      miss: Array.isArray(r.score_missing) && r.score_missing.length ? r.score_missing.join("、") : "",
       bias,
       biasClass: biasClass(bias),
       support: num(r.support_obs, 2),
@@ -281,7 +293,7 @@
       "#", "名稱", "收盤", "漲跌%",
       "支撐", "影子支撐", "壓力", "影子壓力",
       "振幅%", "量(張)", "額(億)",
-      "當沖%", "週轉%", "量比", "爆大量", "均價", "K棒", "法人", "分點", "綜評分", "開盤結構",
+      "當沖%", "週轉%", "量比", "爆大量", "均價", "K棒", "法人", "分點", "綜評分", "加分", "扣分", "風險", "開盤結構",
     ];
 
     rows.forEach((m) => {
@@ -309,6 +321,9 @@
         { html: m.inst, cls: "num " + (m.instCls || "") },
         { html: m.broker, cls: "num" },
         { html: m.score, cls: "num" },
+        { html: m.bonus, cls: "num" },
+        { html: m.pen, cls: "num" },
+        { html: esc(m.risk), cls: m.risk !== "—" ? "risk" : "muted" },
         { html: `<span class="bias ${m.osClass}" title="${m.osReason || ""}">${m.osZh}</span>` },
       ];
       cells.forEach((c, idx) => {
@@ -345,6 +360,11 @@
             <span class="tk-close mono">${m.close}</span>
             <span class="tk-chg mono ${m.chgClass}">${m.chgSigned}</span>
             <span class="tk-score mono">綜評分 <b>${m.score}</b></span>
+          </div>
+          <div class="tk-scoremeta">
+            <span>加分 <b>${m.bonus}</b></span>
+            <span>扣分 <b>${m.pen}</b></span>
+            <span class="${m.risk !== "—" ? "tk-risk" : ""}">風險 ${esc(m.risk)}</span>
           </div>
           <div class="sr-rail" style="--pos:${sr.pos}%">
             <div class="sr-ends">
@@ -391,6 +411,7 @@
           <span><i>收位</i>${m.pos}%</span>
           <span><i>均價</i>${m.vwap}</span>
           <span><i>K棒</i>${m.wick}</span>
+          ${m.miss ? `<span><i>缺資料</i>${esc(m.miss)}</span>` : ""}
           ${m.osReason ? `<span><i>開盤</i>${m.osReason}</span>` : ""}
           ${m.night ? `<span><i>夜盤</i>${m.night}</span>` : ""}
         </div>

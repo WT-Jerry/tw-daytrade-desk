@@ -333,6 +333,18 @@ body {
   white-space: nowrap;
 }
 .tk-score b { color: var(--text); font-weight: 700; }
+.tk-scoremeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.tk-scoremeta b { color: var(--text); font-weight: 700; }
+.tk-scoremeta .tk-risk { color: var(--sr); font-weight: 700; }
+td.risk { color: var(--sr); font-weight: 700; }
 
 .sr-rail { min-width: 0; }
 .sr-ends {
