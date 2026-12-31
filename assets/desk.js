@@ -257,10 +257,6 @@
         if (Number.isNaN(n)) return NaN;
         return Math.max(0, Math.min(100, n));
       })(),
-      bonus: r.score_bonus != null && r.score_bonus !== "" ? num(r.score_bonus, 1) : "—",
-      bonusN: r.score_bonus != null ? Number(r.score_bonus) : NaN,
-      pen: r.score_penalty != null && r.score_penalty !== "" ? num(r.score_penalty, 0) : "—",
-      penN: r.score_penalty != null ? Number(r.score_penalty) : NaN,
       risk: Array.isArray(r.risk_tags) && r.risk_tags.length ? r.risk_tags.join("、") : "—",
       miss: Array.isArray(r.score_missing) && r.score_missing.length ? r.score_missing.join("、") : "",
       bias,
@@ -293,7 +289,7 @@
       "#", "名稱", "收盤", "漲跌%",
       "支撐", "影子支撐", "壓力", "影子壓力",
       "振幅%", "量(張)", "額(億)",
-      "當沖%", "週轉%", "量比", "爆大量", "均價", "K棒", "法人", "分點", "綜評分", "加分", "扣分", "風險", "開盤結構",
+      "當沖%", "週轉%", "量比", "爆大量", "均價", "K棒", "法人", "分點", "綜評分", "風險", "開盤結構",
     ];
 
     rows.forEach((m) => {
@@ -321,8 +317,6 @@
         { html: m.inst, cls: "num " + (m.instCls || "") },
         { html: m.broker, cls: "num" },
         { html: m.score, cls: "num" },
-        { html: m.bonus, cls: "num" },
-        { html: m.pen, cls: "num" },
         { html: esc(m.risk), cls: m.risk !== "—" ? "risk" : "muted" },
         { html: `<span class="bias ${m.osClass}" title="${m.osReason || ""}">${m.osZh}</span>` },
       ];
@@ -361,11 +355,7 @@
             <span class="tk-chg mono ${m.chgClass}">${m.chgSigned}</span>
             <span class="tk-score mono">綜評分 <b>${m.score}</b></span>
           </div>
-          <div class="tk-scoremeta">
-            <span>加分 <b>${m.bonus}</b></span>
-            <span>扣分 <b>${m.pen}</b></span>
-            <span class="${m.risk !== "—" ? "tk-risk" : ""}">風險 ${esc(m.risk)}</span>
-          </div>
+          ${m.risk !== "—" ? `<div class="tk-scoremeta"><span class="tk-risk">風險 ${esc(m.risk)}</span></div>` : ""}
           <div class="sr-rail" style="--pos:${sr.pos}%">
             <div class="sr-ends">
               <span>S ${m.support}</span>
@@ -491,22 +481,24 @@
 
   function stripBiasFromReport(md) {
     if (!md) return md;
+    const drop = new Set(["偏向", "加分", "扣分"]);
     const lines = String(md).split("\n");
-    let col = -1;
+    let dropIdx = null;
     const out = [];
     for (const line of lines) {
       if (!line.startsWith("|")) {
-        col = -1;
+        dropIdx = null;
         out.push(line.replace(/偏向 `\*`＝夜盤微調。?/g, "").replace(/[ \t]{2,}/g, " ").trimEnd());
         continue;
       }
       const cells = line.split("|");
-      if (col < 0) {
-        const idx = cells.findIndex((c) => c.trim() === "偏向");
-        if (idx >= 0) col = idx;
+      if (dropIdx === null) {
+        dropIdx = cells.map((c, i) => (drop.has(c.trim()) ? i : -1)).filter((i) => i >= 0);
       }
-      if (col >= 0 && col < cells.length) {
-        cells.splice(col, 1);
+      if (dropIdx.length) {
+        dropIdx.slice().sort((a, b) => b - a).forEach((i) => {
+          if (i < cells.length) cells.splice(i, 1);
+        });
         out.push(cells.join("|"));
       } else {
         out.push(line);
