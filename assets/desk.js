@@ -281,7 +281,7 @@
       "#", "名稱", "收盤", "漲跌%",
       "支撐", "影子支撐", "壓力", "影子壓力",
       "振幅%", "量(張)", "額(億)",
-      "當沖%", "週轉%", "量比", "爆大量", "均價", "K棒", "法人", "分點", "綜評分", "開盤結構", "偏向",
+      "當沖%", "週轉%", "量比", "爆大量", "均價", "K棒", "法人", "分點", "綜評分", "開盤結構",
     ];
 
     rows.forEach((m) => {
@@ -310,7 +310,6 @@
         { html: m.broker, cls: "num" },
         { html: m.score, cls: "num" },
         { html: `<span class="bias ${m.osClass}" title="${m.osReason || ""}">${m.osZh}</span>` },
-        { html: `<span class="bias ${m.biasClass}">${m.bias}</span>` },
       ];
       cells.forEach((c, idx) => {
         const td = document.createElement("td");
@@ -341,7 +340,6 @@
             <span class="tk-rank">${String(m.i + 1).padStart(2, "0")}</span>
             <span class="tk-code">${m.code}</span>
             <span class="tk-name">${m.name}</span>
-            <span class="bias ${m.biasClass}">${m.bias}</span>
           </div>
           <div class="tk-row2">
             <span class="tk-close mono">${m.close}</span>
@@ -470,7 +468,33 @@
     state.rows = rows;
     applySort(state.sortKey, state.sortDir, false);
 
-    $("d-md").textContent = report.report_text || "(no markdown)";
+  function stripBiasFromReport(md) {
+    if (!md) return md;
+    const lines = String(md).split("\n");
+    let col = -1;
+    const out = [];
+    for (const line of lines) {
+      if (!line.startsWith("|")) {
+        col = -1;
+        out.push(line.replace(/偏向 `\*`＝夜盤微調。?/g, "").replace(/[ \t]{2,}/g, " ").trimEnd());
+        continue;
+      }
+      const cells = line.split("|");
+      if (col < 0) {
+        const idx = cells.findIndex((c) => c.trim() === "偏向");
+        if (idx >= 0) col = idx;
+      }
+      if (col >= 0 && col < cells.length) {
+        cells.splice(col, 1);
+        out.push(cells.join("|"));
+      } else {
+        out.push(line);
+      }
+    }
+    return out.join("\n");
+  }
+
+  $("d-md").textContent = stripBiasFromReport(report.report_text || "(no markdown)");
     if (location.hash !== "#" + date) history.replaceState(null, "", "#" + date);
   }
 
@@ -539,17 +563,6 @@
   $("search").addEventListener("input", (e) => renderArchive(e.target.value));
   document.querySelectorAll("#tbl th[data-sort]").forEach((th) => {
     th.addEventListener("click", () => applySort(th.getAttribute("data-sort"), 1, true));
-  });
-  document.querySelectorAll(".bias-filters .chip").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.filterBias = btn.getAttribute("data-bias") || "all";
-      document.querySelectorAll(".bias-filters .chip").forEach((b) => {
-        const on = b === btn;
-        b.classList.toggle("on", on);
-        b.setAttribute("aria-selected", on ? "true" : "false");
-      });
-      paint();
-    });
   });
   $("advice-bar").addEventListener("click", () => {
     $("advice-bar").classList.toggle("expanded");
