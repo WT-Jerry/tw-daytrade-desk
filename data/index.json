@@ -1,10 +1,29 @@
 {
-  "updated_at": "2026-12-31T14:50:35+08:00",
+  "updated_at": "2027-01-01T07:39:56+08:00",
   "title": "TW Daytrade Desk",
   "timezone": "Asia/Taipei",
   "keep_days": 6,
-  "cutoff": "20261225",
+  "cutoff": "20261226",
   "entries": [
+    {
+      "date": "20261231",
+      "generated_at": "2027-01-01T07:39:56",
+      "gate_tag": "高波動警戒（大跌）",
+      "gate_advice": "|Δ|=509≥300：防多殺多；可找相對抗跌，勿盲目抄底。名單可留，降低「強進場」語氣。",
+      "index_change": -509.0,
+      "index_change_pct": "-1.31%",
+      "index_label": "台指期（CMoney TXF1；07:30 視為夜盤／盤後參考）",
+      "count": 10,
+      "relaxed": false,
+      "top_codes": [
+        "4540 全球傳動",
+        "3022 威強電",
+        "1597 直得",
+        "2634 漢翔",
+        "6112 邁達特"
+      ],
+      "file": "data/reports/20261231.json"
+    },
     {
       "date": "20261230",
       "generated_at": "2026-12-31 14:50:35 +0800",
@@ -63,5 +82,5 @@
       "file": "data/reports/20261228.json"
     }
   ],
-  "count": 3
+  "count": 4
 }
